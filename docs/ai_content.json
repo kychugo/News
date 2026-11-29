@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-29T15:00:43.896039+00:00",
+  "generated_at": "2026-11-29T19:57:55.929798+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
       "topic_title": "Taipei mayor Chiang Wan-an re-elected in tight race as he fends off DPP challenger Puma Shen",
       "topic_url": "https://hongkongfp.com/2026/11/29/taipei-mayor-chiang-wan-an-re-elected-in-tight-race-as-he-fends-off-dpp-challenger-puma-shen/",
-      "generated_at": "2026-11-29T15:00:29.000464+00:00"
+      "generated_at": "2026-11-29T19:57:41.449541+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
       "topic_title": "Taipei mayor Chiang Wan-an re-elected in tight race as he fends off DPP challenger Puma Shen",
       "topic_url": "https://hongkongfp.com/2026/11/29/taipei-mayor-chiang-wan-an-re-elected-in-tight-race-as-he-fends-off-dpp-challenger-puma-shen/",
-      "generated_at": "2026-11-29T15:00:29.237357+00:00"
+      "generated_at": "2026-11-29T19:57:41.602593+00:00"
     }
   },
   "arena": {
@@ -22,14 +22,14 @@
       "topic_summary": "Taipei Mayor Chiang Wan-an was re-elected on Saturday after a nail-biting race against China critic Puma Shen in local elections held across the island democracy.\n\n\n\nTaipei Mayor Chiang Wan-an at his election eve rally on November 27, 2026. Photo: Kyle Lam/HKFP.\n\n\n\nChiang, 47, is a rising star in the Kuomintang party (KMT), which favours closer relations with China, and is seen as a potential future presidential candidate.\n\n\n\nShen, 44, was the underdog in the race for Taipei, which has long been",
       "topic_url": "https://hongkongfp.com/2026/11/29/taipei-mayor-chiang-wan-an-re-elected-in-tight-race-as-he-fends-off-dpp-challenger-puma-shen/",
       "messages": [],
-      "generated_at": "2026-11-29T15:00:36.461460+00:00"
+      "generated_at": "2026-11-29T19:57:48.971293+00:00"
     },
     "zh": {
       "topic_title": "Taipei mayor Chiang Wan-an re-elected in tight race as he fends off DPP challenger Puma Shen",
       "topic_summary": "Taipei Mayor Chiang Wan-an was re-elected on Saturday after a nail-biting race against China critic Puma Shen in local elections held across the island democracy.\n\n\n\nTaipei Mayor Chiang Wan-an at his election eve rally on November 27, 2026. Photo: Kyle Lam/HKFP.\n\n\n\nChiang, 47, is a rising star in the Kuomintang party (KMT), which favours closer relations with China, and is seen as a potential future presidential candidate.\n\n\n\nShen, 44, was the underdog in the race for Taipei, which has long been",
       "topic_url": "https://hongkongfp.com/2026/11/29/taipei-mayor-chiang-wan-an-re-elected-in-tight-race-as-he-fends-off-dpp-challenger-puma-shen/",
       "messages": [],
-      "generated_at": "2026-11-29T15:00:43.895999+00:00"
+      "generated_at": "2026-11-29T19:57:55.929768+00:00"
     }
   }
 }
