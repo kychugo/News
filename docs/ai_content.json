@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-01T08:26:39.438093+00:00",
+  "generated_at": "2026-12-01T13:33:31.167409+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
       "topic_title": "North Korea’s Kim Jong Un arrives in Beijing for state visit with Xi",
       "topic_url": "https://hongkongfp.com/2026/12/01/north-koreas-kim-jong-un-arrives-in-beijing-for-state-visit-with-xi/",
-      "generated_at": "2026-12-01T08:26:24.766460+00:00"
+      "generated_at": "2026-12-01T13:33:15.717475+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
       "topic_title": "North Korea’s Kim Jong Un arrives in Beijing for state visit with Xi",
       "topic_url": "https://hongkongfp.com/2026/12/01/north-koreas-kim-jong-un-arrives-in-beijing-for-state-visit-with-xi/",
-      "generated_at": "2026-12-01T08:26:24.977115+00:00"
+      "generated_at": "2026-12-01T13:33:15.895534+00:00"
     }
   },
   "arena": {
@@ -22,14 +22,14 @@
       "topic_summary": "Kim Jong Un arrived in Beijing on Tuesday for a first state visit to meet with President Xi Jinping, cementing ties as Beijing emerges as a potential intermediary for the North Korean leader and US President Donald Trump.\n\n\n\nThis picture taken on November 30, 2026 and released from North Korea&#8217;s official Korean Central News Agency (KCNA) on December 1, 2026, shows North Korean leader Kim Jong Un (2nd R) and his wife Ri Sol Ju (3rd R) departing Pyongyang by train for a visit to China. Photo",
       "topic_url": "https://hongkongfp.com/2026/12/01/north-koreas-kim-jong-un-arrives-in-beijing-for-state-visit-with-xi/",
       "messages": [],
-      "generated_at": "2026-12-01T08:26:32.153096+00:00"
+      "generated_at": "2026-12-01T13:33:22.940427+00:00"
     },
     "zh": {
       "topic_title": "North Korea’s Kim Jong Un arrives in Beijing for state visit with Xi",
       "topic_summary": "Kim Jong Un arrived in Beijing on Tuesday for a first state visit to meet with President Xi Jinping, cementing ties as Beijing emerges as a potential intermediary for the North Korean leader and US President Donald Trump.\n\n\n\nThis picture taken on November 30, 2026 and released from North Korea&#8217;s official Korean Central News Agency (KCNA) on December 1, 2026, shows North Korean leader Kim Jong Un (2nd R) and his wife Ri Sol Ju (3rd R) departing Pyongyang by train for a visit to China. Photo",
       "topic_url": "https://hongkongfp.com/2026/12/01/north-koreas-kim-jong-un-arrives-in-beijing-for-state-visit-with-xi/",
       "messages": [],
-      "generated_at": "2026-12-01T08:26:39.438056+00:00"
+      "generated_at": "2026-12-01T13:33:31.167372+00:00"
     }
   }
 }
