@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-05T23:55:55.912857+00:00",
+  "generated_at": "2026-12-06T05:14:40.130454+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "China warns against tech ‘iron curtain’ of export controls",
-      "topic_url": "https://hongkongfp.com/2026/12/05/china-warns-against-tech-iron-curtain-of-export-controls/",
-      "generated_at": "2026-12-05T23:55:41.315967+00:00"
+      "topic_title": "China tunnel fire kills 26, world’s deadliest in years",
+      "topic_url": "https://hongkongfp.com/2026/12/06/china-tunnel-fire-kills-26-worlds-deadliest-in-years/",
+      "generated_at": "2026-12-06T05:14:24.701171+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "China warns against tech ‘iron curtain’ of export controls",
-      "topic_url": "https://hongkongfp.com/2026/12/05/china-warns-against-tech-iron-curtain-of-export-controls/",
-      "generated_at": "2026-12-05T23:55:41.483015+00:00"
+      "topic_title": "China tunnel fire kills 26, world’s deadliest in years",
+      "topic_url": "https://hongkongfp.com/2026/12/06/china-tunnel-fire-kills-26-worlds-deadliest-in-years/",
+      "generated_at": "2026-12-06T05:14:25.028779+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "China warns against tech ‘iron curtain’ of export controls",
-      "topic_summary": "Beijing warned on Friday against creating a &#8220;technological iron curtain&#8221; through export controls and restrictions,&nbsp;as China and the United States vie for dominance in the sector.\n\n\n\nNvidia&#8217;s H200 chips. Photo: Nvidia.\n\n\n\nThe two countries are racing to develop increasingly powerful AI technologies, and have accused each other of threatening national security through their use.\n\n\n\n&#8220;The abuse of export controls, the imposition of increasingly restrictive measures on ot",
-      "topic_url": "https://hongkongfp.com/2026/12/05/china-warns-against-tech-iron-curtain-of-export-controls/",
+      "topic_title": "China tunnel fire kills 26, world’s deadliest in years",
+      "topic_summary": "A blaze in an expressway tunnel in eastern China killed 26 people who were trapped after a truck caught fire, state media reported on Saturday, the world&#8217;s deadliest road tunnel fire in years.\n\n\n\nJikeng Tunnel. Photo: Screenschot via CCTV.\n\n\n\n&#8220;A heavy duty semi-trailer truck caught fire, trapping vehicles and people&#8221; in the Jikeng tunnel on the Shenyang-Haikou expressway in Fujian province at around 11:50 pm on Friday, state broadcaster CCTV reported.\n\n\n\nThe fire &#8220;produce",
+      "topic_url": "https://hongkongfp.com/2026/12/06/china-tunnel-fire-kills-26-worlds-deadliest-in-years/",
       "messages": [],
-      "generated_at": "2026-12-05T23:55:48.635589+00:00"
+      "generated_at": "2026-12-06T05:14:32.731814+00:00"
     },
     "zh": {
-      "topic_title": "China warns against tech ‘iron curtain’ of export controls",
-      "topic_summary": "Beijing warned on Friday against creating a &#8220;technological iron curtain&#8221; through export controls and restrictions,&nbsp;as China and the United States vie for dominance in the sector.\n\n\n\nNvidia&#8217;s H200 chips. Photo: Nvidia.\n\n\n\nThe two countries are racing to develop increasingly powerful AI technologies, and have accused each other of threatening national security through their use.\n\n\n\n&#8220;The abuse of export controls, the imposition of increasingly restrictive measures on ot",
-      "topic_url": "https://hongkongfp.com/2026/12/05/china-warns-against-tech-iron-curtain-of-export-controls/",
+      "topic_title": "China tunnel fire kills 26, world’s deadliest in years",
+      "topic_summary": "A blaze in an expressway tunnel in eastern China killed 26 people who were trapped after a truck caught fire, state media reported on Saturday, the world&#8217;s deadliest road tunnel fire in years.\n\n\n\nJikeng Tunnel. Photo: Screenschot via CCTV.\n\n\n\n&#8220;A heavy duty semi-trailer truck caught fire, trapping vehicles and people&#8221; in the Jikeng tunnel on the Shenyang-Haikou expressway in Fujian province at around 11:50 pm on Friday, state broadcaster CCTV reported.\n\n\n\nThe fire &#8220;produce",
+      "topic_url": "https://hongkongfp.com/2026/12/06/china-tunnel-fire-kills-26-worlds-deadliest-in-years/",
       "messages": [],
-      "generated_at": "2026-12-05T23:55:55.912826+00:00"
+      "generated_at": "2026-12-06T05:14:40.130422+00:00"
     }
   }
 }
