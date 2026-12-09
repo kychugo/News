@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-08T23:08:59.271129+00:00",
+  "generated_at": "2026-12-09T03:31:15.893784+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
       "topic_title": "Hong Kong’s Executive Council approves bus fare hikes of up to 9% from January 3",
       "topic_url": "https://hongkongfp.com/2026/12/08/hong-kongs-executive-council-approves-bus-fare-hikes-of-up-to-9-from-january-3/",
-      "generated_at": "2026-12-08T23:08:44.203715+00:00"
+      "generated_at": "2026-12-09T03:31:00.352192+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
       "topic_title": "Hong Kong’s Executive Council approves bus fare hikes of up to 9% from January 3",
       "topic_url": "https://hongkongfp.com/2026/12/08/hong-kongs-executive-council-approves-bus-fare-hikes-of-up-to-9-from-january-3/",
-      "generated_at": "2026-12-08T23:08:44.451396+00:00"
+      "generated_at": "2026-12-09T03:31:00.622778+00:00"
     }
   },
   "arena": {
@@ -22,14 +22,14 @@
       "topic_summary": "Hong Kong&#8217;s Executive Council has approved fare hikes for three local bus operators that will take effect from January 3 next year.\n\n\n\nFile Photo: GovHK.\n\n\n\nKowloon Motor Bus (KMB), which originally applied for a fare increase of 16 per cent, will be allowed to raise fares by 7.3 per cent, according to a government press release on Tuesday.\n\n\n\nCitybus, which applied for a 17.7 per cent jump, has been approved for a 9 per cent increase, while New Lantao Bus has been approved for an 8.5 per ",
       "topic_url": "https://hongkongfp.com/2026/12/08/hong-kongs-executive-council-approves-bus-fare-hikes-of-up-to-9-from-january-3/",
       "messages": [],
-      "generated_at": "2026-12-08T23:08:51.912731+00:00"
+      "generated_at": "2026-12-09T03:31:08.010280+00:00"
     },
     "zh": {
       "topic_title": "Hong Kong’s Executive Council approves bus fare hikes of up to 9% from January 3",
       "topic_summary": "Hong Kong&#8217;s Executive Council has approved fare hikes for three local bus operators that will take effect from January 3 next year.\n\n\n\nFile Photo: GovHK.\n\n\n\nKowloon Motor Bus (KMB), which originally applied for a fare increase of 16 per cent, will be allowed to raise fares by 7.3 per cent, according to a government press release on Tuesday.\n\n\n\nCitybus, which applied for a 17.7 per cent jump, has been approved for a 9 per cent increase, while New Lantao Bus has been approved for an 8.5 per ",
       "topic_url": "https://hongkongfp.com/2026/12/08/hong-kongs-executive-council-approves-bus-fare-hikes-of-up-to-9-from-january-3/",
       "messages": [],
-      "generated_at": "2026-12-08T23:08:59.271086+00:00"
+      "generated_at": "2026-12-09T03:31:15.893751+00:00"
     }
   }
 }
