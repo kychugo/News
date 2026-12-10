@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-09T19:55:54.192661+00:00",
+  "generated_at": "2026-12-10T02:27:02.353524+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "Over a dozen groups call for Hong Kong heat action plan after study links over 3,000 deaths to high temperatures",
-      "topic_url": "https://hongkongfp.com/2026/12/09/over-a-dozen-groups-call-for-hong-kong-heat-action-plan-after-study-links-over-3000-deaths-to-high-temperatures/",
-      "generated_at": "2026-12-09T19:55:39.506023+00:00"
+      "topic_title": "China executes former official in 2.2 billion-yuan corruption case",
+      "topic_url": "https://hongkongfp.com/2026/12/09/china-executes-former-official-in-330-mn-corruption-case/",
+      "generated_at": "2026-12-10T02:26:47.140749+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "Over a dozen groups call for Hong Kong heat action plan after study links over 3,000 deaths to high temperatures",
-      "topic_url": "https://hongkongfp.com/2026/12/09/over-a-dozen-groups-call-for-hong-kong-heat-action-plan-after-study-links-over-3000-deaths-to-high-temperatures/",
-      "generated_at": "2026-12-09T19:55:39.734762+00:00"
+      "topic_title": "China executes former official in 2.2 billion-yuan corruption case",
+      "topic_url": "https://hongkongfp.com/2026/12/09/china-executes-former-official-in-330-mn-corruption-case/",
+      "generated_at": "2026-12-10T02:26:47.718161+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "Over a dozen groups call for Hong Kong heat action plan after study links over 3,000 deaths to high temperatures",
-      "topic_summary": "More than a dozen Hong Kong civic groups have urged authorities to roll out a heat action plan by next summer, after a study estimated that over 3,000 excess deaths could be linked to high temperatures between 2014 and 2023 &#8211; a mortality rate comparable to that of diabetes.\n\n\n\nGreenpeace and CarbonCare InnoLab campaigners patch a leaky umbrella with a red clothes saying &#8220;Heat Action Plan&#8221; during a demonstration outside Hong Kong government headquarters on December 8, 2026. Phot",
-      "topic_url": "https://hongkongfp.com/2026/12/09/over-a-dozen-groups-call-for-hong-kong-heat-action-plan-after-study-links-over-3000-deaths-to-high-temperatures/",
+      "topic_title": "China executes former official in 2.2 billion-yuan corruption case",
+      "topic_summary": "China executed a former official on Wednesday for massive corruption totalling 2.2 billion yuan, a rare instance of the country carrying out a death sentence following a graft conviction.\n\n\n\nYang Youlin. Photo: Screenshot via CCTV.\n\n\n\nYang Youlin, a former deputy director for the Nanjing Economic and Technological Development Zone in eastern Jiangsu province, had been sentenced to death in July, the Supreme People&#8217;s Court said in a statement.\n\n\n\nHe was found guilty of accepting and offerin",
+      "topic_url": "https://hongkongfp.com/2026/12/09/china-executes-former-official-in-330-mn-corruption-case/",
       "messages": [],
-      "generated_at": "2026-12-09T19:55:47.035163+00:00"
+      "generated_at": "2026-12-10T02:26:55.208888+00:00"
     },
     "zh": {
-      "topic_title": "Over a dozen groups call for Hong Kong heat action plan after study links over 3,000 deaths to high temperatures",
-      "topic_summary": "More than a dozen Hong Kong civic groups have urged authorities to roll out a heat action plan by next summer, after a study estimated that over 3,000 excess deaths could be linked to high temperatures between 2014 and 2023 &#8211; a mortality rate comparable to that of diabetes.\n\n\n\nGreenpeace and CarbonCare InnoLab campaigners patch a leaky umbrella with a red clothes saying &#8220;Heat Action Plan&#8221; during a demonstration outside Hong Kong government headquarters on December 8, 2026. Phot",
-      "topic_url": "https://hongkongfp.com/2026/12/09/over-a-dozen-groups-call-for-hong-kong-heat-action-plan-after-study-links-over-3000-deaths-to-high-temperatures/",
+      "topic_title": "China executes former official in 2.2 billion-yuan corruption case",
+      "topic_summary": "China executed a former official on Wednesday for massive corruption totalling 2.2 billion yuan, a rare instance of the country carrying out a death sentence following a graft conviction.\n\n\n\nYang Youlin. Photo: Screenshot via CCTV.\n\n\n\nYang Youlin, a former deputy director for the Nanjing Economic and Technological Development Zone in eastern Jiangsu province, had been sentenced to death in July, the Supreme People&#8217;s Court said in a statement.\n\n\n\nHe was found guilty of accepting and offerin",
+      "topic_url": "https://hongkongfp.com/2026/12/09/china-executes-former-official-in-330-mn-corruption-case/",
       "messages": [],
-      "generated_at": "2026-12-09T19:55:54.192631+00:00"
+      "generated_at": "2026-12-10T02:27:02.353488+00:00"
     }
   }
 }
