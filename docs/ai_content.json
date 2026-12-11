@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-10T21:56:14.337526+00:00",
+  "generated_at": "2026-12-11T05:21:07.277647+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "Hong Kong police arrest eight over HK$2 million credit card fraud and money laundering syndicate",
-      "topic_url": "https://hongkongfp.com/2026/12/10/hong-kong-police-arrest-eight-over-hk2-million-credit-card-fraud-and-money-laundering-syndicate/",
-      "generated_at": "2026-12-10T21:55:59.425404+00:00"
+      "topic_title": "Trump pledges to extend China trade truce ahead of G20",
+      "topic_url": "https://hongkongfp.com/2026/12/11/trump-pledges-to-extend-china-trade-truce-ahead-of-g20/",
+      "generated_at": "2026-12-11T05:20:52.081242+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "Hong Kong police arrest eight over HK$2 million credit card fraud and money laundering syndicate",
-      "topic_url": "https://hongkongfp.com/2026/12/10/hong-kong-police-arrest-eight-over-hk2-million-credit-card-fraud-and-money-laundering-syndicate/",
-      "generated_at": "2026-12-10T21:55:59.623434+00:00"
+      "topic_title": "Trump pledges to extend China trade truce ahead of G20",
+      "topic_url": "https://hongkongfp.com/2026/12/11/trump-pledges-to-extend-china-trade-truce-ahead-of-g20/",
+      "generated_at": "2026-12-11T05:20:52.725912+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "Hong Kong police arrest eight over HK$2 million credit card fraud and money laundering syndicate",
-      "topic_summary": "Hong Kong police have arrested eight people over an alleged credit card fraud and money laundering syndicate accused of scamming victims out of more than HK$2 million.\n\n\n\nPhones and POS terminals used by the scammers. Photo: Hong Kong Police Force.\n\n\n\nPolice said the group of six men and two women, aged 22 to 44, allegedly laundered more than HK$18 million in proceeds of crime between February and December this year, including over HK$2 million in losses from credit card fraud cases.\n\n\n\nSenior I",
-      "topic_url": "https://hongkongfp.com/2026/12/10/hong-kong-police-arrest-eight-over-hk2-million-credit-card-fraud-and-money-laundering-syndicate/",
+      "topic_title": "Trump pledges to extend China trade truce ahead of G20",
+      "topic_summary": "US President Donald Trump said Thursday, ahead of his expected meeting with Chinese leader Xi Jinping at the G20 summit, that Washington&#8217;s trade truce with Beijing will be extended.\n\n\n\nUS President Donald Trump and Chinese President Xi Jinping at the Asia-Pacific Economic Cooperation (APEC) in Shenzhen, China on Thursday, November 19, 2026. Photo: White House/Daniel Torok.\n\n\n\nAsked if both leaders would prolong the pause, which expires January 10, Trump told reporters: &#8220;We&#8217;ll e",
+      "topic_url": "https://hongkongfp.com/2026/12/11/trump-pledges-to-extend-china-trade-truce-ahead-of-g20/",
       "messages": [],
-      "generated_at": "2026-12-10T21:56:07.001927+00:00"
+      "generated_at": "2026-12-11T05:20:59.984085+00:00"
     },
     "zh": {
-      "topic_title": "Hong Kong police arrest eight over HK$2 million credit card fraud and money laundering syndicate",
-      "topic_summary": "Hong Kong police have arrested eight people over an alleged credit card fraud and money laundering syndicate accused of scamming victims out of more than HK$2 million.\n\n\n\nPhones and POS terminals used by the scammers. Photo: Hong Kong Police Force.\n\n\n\nPolice said the group of six men and two women, aged 22 to 44, allegedly laundered more than HK$18 million in proceeds of crime between February and December this year, including over HK$2 million in losses from credit card fraud cases.\n\n\n\nSenior I",
-      "topic_url": "https://hongkongfp.com/2026/12/10/hong-kong-police-arrest-eight-over-hk2-million-credit-card-fraud-and-money-laundering-syndicate/",
+      "topic_title": "Trump pledges to extend China trade truce ahead of G20",
+      "topic_summary": "US President Donald Trump said Thursday, ahead of his expected meeting with Chinese leader Xi Jinping at the G20 summit, that Washington&#8217;s trade truce with Beijing will be extended.\n\n\n\nUS President Donald Trump and Chinese President Xi Jinping at the Asia-Pacific Economic Cooperation (APEC) in Shenzhen, China on Thursday, November 19, 2026. Photo: White House/Daniel Torok.\n\n\n\nAsked if both leaders would prolong the pause, which expires January 10, Trump told reporters: &#8220;We&#8217;ll e",
+      "topic_url": "https://hongkongfp.com/2026/12/11/trump-pledges-to-extend-china-trade-truce-ahead-of-g20/",
       "messages": [],
-      "generated_at": "2026-12-10T21:56:14.337501+00:00"
+      "generated_at": "2026-12-11T05:21:07.277608+00:00"
     }
   }
 }
