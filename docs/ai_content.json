@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-11T13:07:48.269743+00:00",
+  "generated_at": "2026-12-11T22:50:20.105804+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "Health authorities trace contacts after Hong Kong hospital worker tests positive for measles",
-      "topic_url": "https://hongkongfp.com/2026/12/11/health-authorities-trace-contacts-after-hong-kong-hospital-worker-tests-positive-for-measles/",
-      "generated_at": "2026-12-11T13:07:33.992389+00:00"
+      "topic_title": "Hong Kong anti-graft watchdog arrests 14 over defective pillars at new Tung Chung West MTR station",
+      "topic_url": "https://hongkongfp.com/2026/12/11/hong-kong-anti-graft-watchdog-arrests-14-over-defective-pillars-at-new-tung-chung-west-mtr-station/",
+      "generated_at": "2026-12-11T22:50:05.047909+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "Health authorities trace contacts after Hong Kong hospital worker tests positive for measles",
-      "topic_url": "https://hongkongfp.com/2026/12/11/health-authorities-trace-contacts-after-hong-kong-hospital-worker-tests-positive-for-measles/",
-      "generated_at": "2026-12-11T13:07:34.166281+00:00"
+      "topic_title": "Hong Kong anti-graft watchdog arrests 14 over defective pillars at new Tung Chung West MTR station",
+      "topic_url": "https://hongkongfp.com/2026/12/11/hong-kong-anti-graft-watchdog-arrests-14-over-defective-pillars-at-new-tung-chung-west-mtr-station/",
+      "generated_at": "2026-12-11T22:50:05.237977+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "Health authorities trace contacts after Hong Kong hospital worker tests positive for measles",
-      "topic_summary": "Hong Kong&#8217;s health authority has announced an investigation into a measles case after a public hospital ward attendant contracted the virus, with 90 people, including medics, listed as close contacts.\n\n\n\nPrince of Wales Hospital. Photo: Chinese University of Hong Kong. \n\n\n\nThe Centre for Health Protection (CHP) said in a statement issued on Thursday that a 53-year-old woman had tested positive for the measles virus two days earlier, marking the 10th measles case recorded in Hong Kong this ",
-      "topic_url": "https://hongkongfp.com/2026/12/11/health-authorities-trace-contacts-after-hong-kong-hospital-worker-tests-positive-for-measles/",
+      "topic_title": "Hong Kong anti-graft watchdog arrests 14 over defective pillars at new Tung Chung West MTR station",
+      "topic_summary": "Hong Kong&#8217;s anti-graft watchdog has arrested 14 employees of the main contractor for the new Tung Chung West MTR Station over two dozen underfilled pillars, after they allegedly attempted to conceal the defects using substandard fill materials and falsified documents.\n\n\n\nThe Independent Commission Against Corruption (ICAC). File photo: Kyle Lam/HKFP.\n\n\n\nThe Independent Commission Against Corruption (ICAC) said on Friday that it had apprehended 13 men and one woman, aged 29 to 57, employed ",
+      "topic_url": "https://hongkongfp.com/2026/12/11/hong-kong-anti-graft-watchdog-arrests-14-over-defective-pillars-at-new-tung-chung-west-mtr-station/",
       "messages": [],
-      "generated_at": "2026-12-11T13:07:41.361566+00:00"
+      "generated_at": "2026-12-11T22:50:12.438402+00:00"
     },
     "zh": {
-      "topic_title": "Health authorities trace contacts after Hong Kong hospital worker tests positive for measles",
-      "topic_summary": "Hong Kong&#8217;s health authority has announced an investigation into a measles case after a public hospital ward attendant contracted the virus, with 90 people, including medics, listed as close contacts.\n\n\n\nPrince of Wales Hospital. Photo: Chinese University of Hong Kong. \n\n\n\nThe Centre for Health Protection (CHP) said in a statement issued on Thursday that a 53-year-old woman had tested positive for the measles virus two days earlier, marking the 10th measles case recorded in Hong Kong this ",
-      "topic_url": "https://hongkongfp.com/2026/12/11/health-authorities-trace-contacts-after-hong-kong-hospital-worker-tests-positive-for-measles/",
+      "topic_title": "Hong Kong anti-graft watchdog arrests 14 over defective pillars at new Tung Chung West MTR station",
+      "topic_summary": "Hong Kong&#8217;s anti-graft watchdog has arrested 14 employees of the main contractor for the new Tung Chung West MTR Station over two dozen underfilled pillars, after they allegedly attempted to conceal the defects using substandard fill materials and falsified documents.\n\n\n\nThe Independent Commission Against Corruption (ICAC). File photo: Kyle Lam/HKFP.\n\n\n\nThe Independent Commission Against Corruption (ICAC) said on Friday that it had apprehended 13 men and one woman, aged 29 to 57, employed ",
+      "topic_url": "https://hongkongfp.com/2026/12/11/hong-kong-anti-graft-watchdog-arrests-14-over-defective-pillars-at-new-tung-chung-west-mtr-station/",
       "messages": [],
-      "generated_at": "2026-12-11T13:07:48.269711+00:00"
+      "generated_at": "2026-12-11T22:50:20.105763+00:00"
     }
   }
 }
