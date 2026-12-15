@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-15T09:31:28.486692+00:00",
+  "generated_at": "2026-12-15T13:47:14.706375+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "3 workers injured, including 2 left in critical condition, after explosion at Kwai Chung food factory",
-      "topic_url": "https://hongkongfp.com/2026/12/15/3-workers-injured-including-2-left-in-critical-condition-after-explosion-at-kwai-chung-food-factory/",
-      "generated_at": "2026-12-15T09:31:13.867015+00:00"
+      "topic_title": "New York teen denies murdering Chinese chef Jacky Liang: court filing",
+      "topic_url": "https://hongkongfp.com/2026/12/15/new-york-teen-denies-murdering-chinese-chef-jacky-liang-court-filing/",
+      "generated_at": "2026-12-15T13:47:00.016570+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "3 workers injured, including 2 left in critical condition, after explosion at Kwai Chung food factory",
-      "topic_url": "https://hongkongfp.com/2026/12/15/3-workers-injured-including-2-left-in-critical-condition-after-explosion-at-kwai-chung-food-factory/",
-      "generated_at": "2026-12-15T09:31:14.089667+00:00"
+      "topic_title": "New York teen denies murdering Chinese chef Jacky Liang: court filing",
+      "topic_url": "https://hongkongfp.com/2026/12/15/new-york-teen-denies-murdering-chinese-chef-jacky-liang-court-filing/",
+      "generated_at": "2026-12-15T13:47:00.301963+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "3 workers injured, including 2 left in critical condition, after explosion at Kwai Chung food factory",
-      "topic_summary": "Three workers have been injured after an explosion at a food factory in a Kwai Chung industrial building, with two of them seriously burned and left unconscious.\n\n\n\nA worker loaded onto an ambulance after an explosion at a food factory in Kwai Chung on December 14, 2026. Screenshot: Internet.\n\n\n\nPolice received multiple reports at around 3pm of a suspected fire and an explosion heard from a unit at Sun Fung Centre.\n\n\n\nFirefighters arrived at the scene and extinguished the blaze. Around 70 people",
-      "topic_url": "https://hongkongfp.com/2026/12/15/3-workers-injured-including-2-left-in-critical-condition-after-explosion-at-kwai-chung-food-factory/",
+      "topic_title": "New York teen denies murdering Chinese chef Jacky Liang: court filing",
+      "topic_summary": "A 17-year-old boy accused of murdering Chinese chef Liang Jiecai in a brutal attack on the New York subway pleaded not guilty on Monday, court filings showed.\n\n\n\nProtesters outside Kings County family court ahead of a hearing for the 12-year-old accused in the murder of Chinese chef Liang &#8220;Jacky&#8221; Jie Cai in New York on December 11, 2026. Photo: Kena Betancur/AFP.\n\n\n\nThe 42-year-old died on December 4, days after a brutal beating on a subway platform that was caught on video.\n\n\n\nThe 1",
+      "topic_url": "https://hongkongfp.com/2026/12/15/new-york-teen-denies-murdering-chinese-chef-jacky-liang-court-filing/",
       "messages": [],
-      "generated_at": "2026-12-15T09:31:21.248915+00:00"
+      "generated_at": "2026-12-15T13:47:07.373364+00:00"
     },
     "zh": {
-      "topic_title": "3 workers injured, including 2 left in critical condition, after explosion at Kwai Chung food factory",
-      "topic_summary": "Three workers have been injured after an explosion at a food factory in a Kwai Chung industrial building, with two of them seriously burned and left unconscious.\n\n\n\nA worker loaded onto an ambulance after an explosion at a food factory in Kwai Chung on December 14, 2026. Screenshot: Internet.\n\n\n\nPolice received multiple reports at around 3pm of a suspected fire and an explosion heard from a unit at Sun Fung Centre.\n\n\n\nFirefighters arrived at the scene and extinguished the blaze. Around 70 people",
-      "topic_url": "https://hongkongfp.com/2026/12/15/3-workers-injured-including-2-left-in-critical-condition-after-explosion-at-kwai-chung-food-factory/",
+      "topic_title": "New York teen denies murdering Chinese chef Jacky Liang: court filing",
+      "topic_summary": "A 17-year-old boy accused of murdering Chinese chef Liang Jiecai in a brutal attack on the New York subway pleaded not guilty on Monday, court filings showed.\n\n\n\nProtesters outside Kings County family court ahead of a hearing for the 12-year-old accused in the murder of Chinese chef Liang &#8220;Jacky&#8221; Jie Cai in New York on December 11, 2026. Photo: Kena Betancur/AFP.\n\n\n\nThe 42-year-old died on December 4, days after a brutal beating on a subway platform that was caught on video.\n\n\n\nThe 1",
+      "topic_url": "https://hongkongfp.com/2026/12/15/new-york-teen-denies-murdering-chinese-chef-jacky-liang-court-filing/",
       "messages": [],
-      "generated_at": "2026-12-15T09:31:28.486661+00:00"
+      "generated_at": "2026-12-15T13:47:14.706334+00:00"
     }
   }
 }
