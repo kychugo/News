@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-15T00:26:58.092060+00:00",
+  "generated_at": "2026-12-15T09:31:28.486692+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "Hong Kong records over 50 million tourists in past 11 months, up 12% from last year",
-      "topic_url": "https://hongkongfp.com/2026/12/14/hong-kong-records-over-50-million-tourists-in-past-11-months-up-12-from-last-year/",
-      "generated_at": "2026-12-15T00:26:42.724042+00:00"
+      "topic_title": "3 workers injured, including 2 left in critical condition, after explosion at Kwai Chung food factory",
+      "topic_url": "https://hongkongfp.com/2026/12/15/3-workers-injured-including-2-left-in-critical-condition-after-explosion-at-kwai-chung-food-factory/",
+      "generated_at": "2026-12-15T09:31:13.867015+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "Hong Kong records over 50 million tourists in past 11 months, up 12% from last year",
-      "topic_url": "https://hongkongfp.com/2026/12/14/hong-kong-records-over-50-million-tourists-in-past-11-months-up-12-from-last-year/",
-      "generated_at": "2026-12-15T00:26:43.077542+00:00"
+      "topic_title": "3 workers injured, including 2 left in critical condition, after explosion at Kwai Chung food factory",
+      "topic_url": "https://hongkongfp.com/2026/12/15/3-workers-injured-including-2-left-in-critical-condition-after-explosion-at-kwai-chung-food-factory/",
+      "generated_at": "2026-12-15T09:31:14.089667+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "Hong Kong records over 50 million tourists in past 11 months, up 12% from last year",
-      "topic_summary": "Hong Kong recorded over 50 million tourists from around the world in the past 11 months, an increase of 12 per cent compared to last year.\n\n\n\nTourists take photos on the Po Pin Chau observation deck in Sai Kung on October 1, 2026. Photo: Kyle Lam/HKFP.\n\n\n\nThe Hong Kong Tourism Board said in a statement on Monday that the city recorded 4.65 million provisional visitor arrivals in November, an 11 per cent increase from the same month last year.\n\n\n\nThe authority attributed the rise to a series of m",
-      "topic_url": "https://hongkongfp.com/2026/12/14/hong-kong-records-over-50-million-tourists-in-past-11-months-up-12-from-last-year/",
+      "topic_title": "3 workers injured, including 2 left in critical condition, after explosion at Kwai Chung food factory",
+      "topic_summary": "Three workers have been injured after an explosion at a food factory in a Kwai Chung industrial building, with two of them seriously burned and left unconscious.\n\n\n\nA worker loaded onto an ambulance after an explosion at a food factory in Kwai Chung on December 14, 2026. Screenshot: Internet.\n\n\n\nPolice received multiple reports at around 3pm of a suspected fire and an explosion heard from a unit at Sun Fung Centre.\n\n\n\nFirefighters arrived at the scene and extinguished the blaze. Around 70 people",
+      "topic_url": "https://hongkongfp.com/2026/12/15/3-workers-injured-including-2-left-in-critical-condition-after-explosion-at-kwai-chung-food-factory/",
       "messages": [],
-      "generated_at": "2026-12-15T00:26:50.854554+00:00"
+      "generated_at": "2026-12-15T09:31:21.248915+00:00"
     },
     "zh": {
-      "topic_title": "Hong Kong records over 50 million tourists in past 11 months, up 12% from last year",
-      "topic_summary": "Hong Kong recorded over 50 million tourists from around the world in the past 11 months, an increase of 12 per cent compared to last year.\n\n\n\nTourists take photos on the Po Pin Chau observation deck in Sai Kung on October 1, 2026. Photo: Kyle Lam/HKFP.\n\n\n\nThe Hong Kong Tourism Board said in a statement on Monday that the city recorded 4.65 million provisional visitor arrivals in November, an 11 per cent increase from the same month last year.\n\n\n\nThe authority attributed the rise to a series of m",
-      "topic_url": "https://hongkongfp.com/2026/12/14/hong-kong-records-over-50-million-tourists-in-past-11-months-up-12-from-last-year/",
+      "topic_title": "3 workers injured, including 2 left in critical condition, after explosion at Kwai Chung food factory",
+      "topic_summary": "Three workers have been injured after an explosion at a food factory in a Kwai Chung industrial building, with two of them seriously burned and left unconscious.\n\n\n\nA worker loaded onto an ambulance after an explosion at a food factory in Kwai Chung on December 14, 2026. Screenshot: Internet.\n\n\n\nPolice received multiple reports at around 3pm of a suspected fire and an explosion heard from a unit at Sun Fung Centre.\n\n\n\nFirefighters arrived at the scene and extinguished the blaze. Around 70 people",
+      "topic_url": "https://hongkongfp.com/2026/12/15/3-workers-injured-including-2-left-in-critical-condition-after-explosion-at-kwai-chung-food-factory/",
       "messages": [],
-      "generated_at": "2026-12-15T00:26:58.092022+00:00"
+      "generated_at": "2026-12-15T09:31:28.486661+00:00"
     }
   }
 }
