@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-17T17:40:34.324371+00:00",
+  "generated_at": "2026-12-17T21:55:50.343326+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
       "topic_title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
       "topic_url": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/",
-      "generated_at": "2026-12-17T17:40:19.432602+00:00"
+      "generated_at": "2026-12-17T21:55:34.821270+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
       "topic_title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
       "topic_url": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/",
-      "generated_at": "2026-12-17T17:40:19.667513+00:00"
+      "generated_at": "2026-12-17T21:55:35.076154+00:00"
     }
   },
   "arena": {
@@ -22,14 +22,14 @@
       "topic_summary": "Personal data belonging to over 7,700 accounts connected to a Hong Kong university’s online form system has been leaked. It is the latest in a string of cyberattacks to have hit the city&#8217;s companies and institutions.\n\n\n\nShue Yan University. Photo: Shue Yan University. \n\n\n\nShue Yan University (HKSYU) discovered the cybersecurity incident involving its online system eForm on Tuesday, the institution said in a Thursday statement. “Personal data belonging to HKSYU staff, students, parents, adm",
       "topic_url": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/",
       "messages": [],
-      "generated_at": "2026-12-17T17:40:27.152122+00:00"
+      "generated_at": "2026-12-17T21:55:42.662244+00:00"
     },
     "zh": {
       "topic_title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
       "topic_summary": "Personal data belonging to over 7,700 accounts connected to a Hong Kong university’s online form system has been leaked. It is the latest in a string of cyberattacks to have hit the city&#8217;s companies and institutions.\n\n\n\nShue Yan University. Photo: Shue Yan University. \n\n\n\nShue Yan University (HKSYU) discovered the cybersecurity incident involving its online system eForm on Tuesday, the institution said in a Thursday statement. “Personal data belonging to HKSYU staff, students, parents, adm",
       "topic_url": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/",
       "messages": [],
-      "generated_at": "2026-12-17T17:40:34.324333+00:00"
+      "generated_at": "2026-12-17T21:55:50.343294+00:00"
     }
   }
 }
