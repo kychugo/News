@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-17T21:55:50.343326+00:00",
+  "generated_at": "2026-12-18T03:32:46.865385+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
-      "topic_url": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/",
-      "generated_at": "2026-12-17T21:55:34.821270+00:00"
+      "topic_title": "Abby Choi murder: All 3 former in-laws lodge appeals against convictions",
+      "topic_url": "https://hongkongfp.com/2026/12/18/abby-choi-murder-all-3-former-in-laws-lodge-appeals-against-convictions/",
+      "generated_at": "2026-12-18T03:32:31.995333+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
-      "topic_url": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/",
-      "generated_at": "2026-12-17T21:55:35.076154+00:00"
+      "topic_title": "Abby Choi murder: All 3 former in-laws lodge appeals against convictions",
+      "topic_url": "https://hongkongfp.com/2026/12/18/abby-choi-murder-all-3-former-in-laws-lodge-appeals-against-convictions/",
+      "generated_at": "2026-12-18T03:32:32.429913+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
-      "topic_summary": "Personal data belonging to over 7,700 accounts connected to a Hong Kong university’s online form system has been leaked. It is the latest in a string of cyberattacks to have hit the city&#8217;s companies and institutions.\n\n\n\nShue Yan University. Photo: Shue Yan University. \n\n\n\nShue Yan University (HKSYU) discovered the cybersecurity incident involving its online system eForm on Tuesday, the institution said in a Thursday statement. “Personal data belonging to HKSYU staff, students, parents, adm",
-      "topic_url": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/",
+      "topic_title": "Abby Choi murder: All 3 former in-laws lodge appeals against convictions",
+      "topic_summary": "The three former in-laws of Hong Kong model Abby Choi, who were found guilty of murdering her in a gruesome attack nearly four years ago, have lodged appeals against their conviction.\n\n\n\nHong Kong model and influencer Abby Choi, whose dismembered body was found by police in a Tai Po house on February 24, 2023. Photo: @xxabbyc/Instagram.\n\n\n\nAnthony Kwong, the older brother of Choi’s ex-husband Alex Kwong, filed an appeal against his murder conviction on Wednesday. He is the last of the trio to ap",
+      "topic_url": "https://hongkongfp.com/2026/12/18/abby-choi-murder-all-3-former-in-laws-lodge-appeals-against-convictions/",
       "messages": [],
-      "generated_at": "2026-12-17T21:55:42.662244+00:00"
+      "generated_at": "2026-12-18T03:32:39.647216+00:00"
     },
     "zh": {
-      "topic_title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
-      "topic_summary": "Personal data belonging to over 7,700 accounts connected to a Hong Kong university’s online form system has been leaked. It is the latest in a string of cyberattacks to have hit the city&#8217;s companies and institutions.\n\n\n\nShue Yan University. Photo: Shue Yan University. \n\n\n\nShue Yan University (HKSYU) discovered the cybersecurity incident involving its online system eForm on Tuesday, the institution said in a Thursday statement. “Personal data belonging to HKSYU staff, students, parents, adm",
-      "topic_url": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/",
+      "topic_title": "Abby Choi murder: All 3 former in-laws lodge appeals against convictions",
+      "topic_summary": "The three former in-laws of Hong Kong model Abby Choi, who were found guilty of murdering her in a gruesome attack nearly four years ago, have lodged appeals against their conviction.\n\n\n\nHong Kong model and influencer Abby Choi, whose dismembered body was found by police in a Tai Po house on February 24, 2023. Photo: @xxabbyc/Instagram.\n\n\n\nAnthony Kwong, the older brother of Choi’s ex-husband Alex Kwong, filed an appeal against his murder conviction on Wednesday. He is the last of the trio to ap",
+      "topic_url": "https://hongkongfp.com/2026/12/18/abby-choi-murder-all-3-former-in-laws-lodge-appeals-against-convictions/",
       "messages": [],
-      "generated_at": "2026-12-17T21:55:50.343294+00:00"
+      "generated_at": "2026-12-18T03:32:46.865366+00:00"
     }
   }
 }
