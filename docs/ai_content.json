@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-18T11:57:37.239296+00:00",
+  "generated_at": "2026-12-18T17:25:15.647352+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts",
-      "topic_url": "https://hongkongfp.com/2026/12/18/hong-kong-media-watchdog-proposes-ban-on-unsupervised-ai-automation-deepfakes-in-tv-broadcasts/",
-      "generated_at": "2026-12-18T11:57:23.025654+00:00"
+      "topic_title": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
+      "topic_url": "https://hongkongfp.com/2026/12/18/elderly-taxi-driver-granted-bail-over-facebook-repost-allegedly-urging-public-to-boycott-election/",
+      "generated_at": "2026-12-18T17:25:00.519970+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts",
-      "topic_url": "https://hongkongfp.com/2026/12/18/hong-kong-media-watchdog-proposes-ban-on-unsupervised-ai-automation-deepfakes-in-tv-broadcasts/",
-      "generated_at": "2026-12-18T11:57:23.204098+00:00"
+      "topic_title": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
+      "topic_url": "https://hongkongfp.com/2026/12/18/elderly-taxi-driver-granted-bail-over-facebook-repost-allegedly-urging-public-to-boycott-election/",
+      "generated_at": "2026-12-18T17:25:00.713557+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts",
-      "topic_summary": "Hong Kong’s media watchdog has proposed regulatory guidelines on the use of artificial intelligence (AI) in television broadcast material, including bans on unsupervised automation and the presentation of AI-generated content as real-life events in news programming.\n\n\n\nThe Communications Authority. Photo: OFCA.\n\n\n\nThe Communications Authority (CA) made the proposals in a Thursday consultation document which reviewed the existing codes of practice for TV broadcasts. It said that AI adoption had b",
-      "topic_url": "https://hongkongfp.com/2026/12/18/hong-kong-media-watchdog-proposes-ban-on-unsupervised-ai-automation-deepfakes-in-tv-broadcasts/",
+      "topic_title": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
+      "topic_summary": "A taxi driver has been granted bail after being charged with inciting the public not to vote in last year&#8217;s Legislative Council elections.\n\n\n\nPolice officers at a Tai Po polling station for the 2025 LegCo elections, on December 7, 2025. Photo: Kyle Lam/HKFP.\n\n\n\nSar Siu-hung, 75, appeared at the West Kowloon Magistrates&#8217; Courts on Friday after being charged by the Independent Commission Against Corruption (ICAC) on Wednesday.\n\n\n\nAccording to a court document, Sar &#8220;engaged in ill",
+      "topic_url": "https://hongkongfp.com/2026/12/18/elderly-taxi-driver-granted-bail-over-facebook-repost-allegedly-urging-public-to-boycott-election/",
       "messages": [],
-      "generated_at": "2026-12-18T11:57:30.324148+00:00"
+      "generated_at": "2026-12-18T17:25:08.437227+00:00"
     },
     "zh": {
-      "topic_title": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts",
-      "topic_summary": "Hong Kong’s media watchdog has proposed regulatory guidelines on the use of artificial intelligence (AI) in television broadcast material, including bans on unsupervised automation and the presentation of AI-generated content as real-life events in news programming.\n\n\n\nThe Communications Authority. Photo: OFCA.\n\n\n\nThe Communications Authority (CA) made the proposals in a Thursday consultation document which reviewed the existing codes of practice for TV broadcasts. It said that AI adoption had b",
-      "topic_url": "https://hongkongfp.com/2026/12/18/hong-kong-media-watchdog-proposes-ban-on-unsupervised-ai-automation-deepfakes-in-tv-broadcasts/",
+      "topic_title": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
+      "topic_summary": "A taxi driver has been granted bail after being charged with inciting the public not to vote in last year&#8217;s Legislative Council elections.\n\n\n\nPolice officers at a Tai Po polling station for the 2025 LegCo elections, on December 7, 2025. Photo: Kyle Lam/HKFP.\n\n\n\nSar Siu-hung, 75, appeared at the West Kowloon Magistrates&#8217; Courts on Friday after being charged by the Independent Commission Against Corruption (ICAC) on Wednesday.\n\n\n\nAccording to a court document, Sar &#8220;engaged in ill",
+      "topic_url": "https://hongkongfp.com/2026/12/18/elderly-taxi-driver-granted-bail-over-facebook-repost-allegedly-urging-public-to-boycott-election/",
       "messages": [],
-      "generated_at": "2026-12-18T11:57:37.239266+00:00"
+      "generated_at": "2026-12-18T17:25:15.647317+00:00"
     }
   }
 }
