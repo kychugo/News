@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-18T21:46:48.361232+00:00",
+  "generated_at": "2026-12-19T03:28:42.447106+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
-      "topic_url": "https://hongkongfp.com/2026/12/18/elderly-taxi-driver-granted-bail-over-facebook-repost-allegedly-urging-public-to-boycott-election/",
-      "generated_at": "2026-12-18T21:46:33.085246+00:00"
+      "topic_title": "Donald Trump labels Taiwan-made chips as ‘made in China’",
+      "topic_url": "https://hongkongfp.com/2026/12/19/donald-trump-labels-taiwan-made-chips-as-made-in-china/",
+      "generated_at": "2026-12-19T03:28:27.020453+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
-      "topic_url": "https://hongkongfp.com/2026/12/18/elderly-taxi-driver-granted-bail-over-facebook-repost-allegedly-urging-public-to-boycott-election/",
-      "generated_at": "2026-12-18T21:46:33.266834+00:00"
+      "topic_title": "Donald Trump labels Taiwan-made chips as ‘made in China’",
+      "topic_url": "https://hongkongfp.com/2026/12/19/donald-trump-labels-taiwan-made-chips-as-made-in-china/",
+      "generated_at": "2026-12-19T03:28:27.419027+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
-      "topic_summary": "A taxi driver has been granted bail after being charged with inciting the public not to vote in last year&#8217;s Legislative Council elections.\n\n\n\nPolice officers at a Tai Po polling station for the 2025 LegCo elections, on December 7, 2025. Photo: Kyle Lam/HKFP.\n\n\n\nSar Siu-hung, 75, appeared at the West Kowloon Magistrates&#8217; Courts on Friday after being charged by the Independent Commission Against Corruption (ICAC) on Wednesday.\n\n\n\nAccording to a court document, Sar &#8220;engaged in ill",
-      "topic_url": "https://hongkongfp.com/2026/12/18/elderly-taxi-driver-granted-bail-over-facebook-repost-allegedly-urging-public-to-boycott-election/",
+      "topic_title": "Donald Trump labels Taiwan-made chips as ‘made in China’",
+      "topic_summary": "US President Donald Trump labelled Taiwan-made chips as &#8220;made in China&#8221; on Friday, appearing to suggest that such products manufactured on the self-ruled island were synonymous with them being&nbsp;made in the world&#8217;s second-biggest economy.\n\n\n\nUS President Donald Trump in 2026. File photo: White House.\n\n\n\nReferring to concerns over US export controls on advanced semiconductors, Trump told reporters: &#8220;The chips are made in the country that everyone&#8217;s talking about. ",
+      "topic_url": "https://hongkongfp.com/2026/12/19/donald-trump-labels-taiwan-made-chips-as-made-in-china/",
       "messages": [],
-      "generated_at": "2026-12-18T21:46:40.464971+00:00"
+      "generated_at": "2026-12-19T03:28:35.109967+00:00"
     },
     "zh": {
-      "topic_title": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
-      "topic_summary": "A taxi driver has been granted bail after being charged with inciting the public not to vote in last year&#8217;s Legislative Council elections.\n\n\n\nPolice officers at a Tai Po polling station for the 2025 LegCo elections, on December 7, 2025. Photo: Kyle Lam/HKFP.\n\n\n\nSar Siu-hung, 75, appeared at the West Kowloon Magistrates&#8217; Courts on Friday after being charged by the Independent Commission Against Corruption (ICAC) on Wednesday.\n\n\n\nAccording to a court document, Sar &#8220;engaged in ill",
-      "topic_url": "https://hongkongfp.com/2026/12/18/elderly-taxi-driver-granted-bail-over-facebook-repost-allegedly-urging-public-to-boycott-election/",
+      "topic_title": "Donald Trump labels Taiwan-made chips as ‘made in China’",
+      "topic_summary": "US President Donald Trump labelled Taiwan-made chips as &#8220;made in China&#8221; on Friday, appearing to suggest that such products manufactured on the self-ruled island were synonymous with them being&nbsp;made in the world&#8217;s second-biggest economy.\n\n\n\nUS President Donald Trump in 2026. File photo: White House.\n\n\n\nReferring to concerns over US export controls on advanced semiconductors, Trump told reporters: &#8220;The chips are made in the country that everyone&#8217;s talking about. ",
+      "topic_url": "https://hongkongfp.com/2026/12/19/donald-trump-labels-taiwan-made-chips-as-made-in-china/",
       "messages": [],
-      "generated_at": "2026-12-18T21:46:48.361200+00:00"
+      "generated_at": "2026-12-19T03:28:42.447072+00:00"
     }
   }
 }
