@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-20T11:36:51.582789+00:00",
+  "generated_at": "2026-12-20T16:52:13.167477+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
       "topic_title": "Taiwan rejects Donald Trump’s remarks on ‘made in China’ AI chips",
       "topic_url": "https://hongkongfp.com/2026/12/20/taiwan-rejects-donald-trumps-remarks-on-made-in-china-ai-chips/",
-      "generated_at": "2026-12-20T11:36:37.247930+00:00"
+      "generated_at": "2026-12-20T16:51:57.122029+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
       "topic_title": "Taiwan rejects Donald Trump’s remarks on ‘made in China’ AI chips",
       "topic_url": "https://hongkongfp.com/2026/12/20/taiwan-rejects-donald-trumps-remarks-on-made-in-china-ai-chips/",
-      "generated_at": "2026-12-20T11:36:37.480249+00:00"
+      "generated_at": "2026-12-20T16:51:57.423561+00:00"
     }
   },
   "arena": {
@@ -22,14 +22,14 @@
       "topic_summary": "Taiwan pushed back&nbsp;on Saturday against &#8220;false&#8221; remarks by US President Donald Trump, who suggested advanced chips manufactured on the self-ruled island democracy were &#8220;made in China&#8221;.\n\n\n\nPhoto: Tom Grundy/HKFP.\n\n\n\nTrump was discussing US export controls on advanced semiconductors, a day after US Commerce Secretary Howard Lutnick faced criticism from senators over efforts to prevent Nvidia chips from reaching China.\n\n\n\n&#8220;The chips are made in the country that eve",
       "topic_url": "https://hongkongfp.com/2026/12/20/taiwan-rejects-donald-trumps-remarks-on-made-in-china-ai-chips/",
       "messages": [],
-      "generated_at": "2026-12-20T11:36:44.612608+00:00"
+      "generated_at": "2026-12-20T16:52:05.616474+00:00"
     },
     "zh": {
       "topic_title": "Taiwan rejects Donald Trump’s remarks on ‘made in China’ AI chips",
       "topic_summary": "Taiwan pushed back&nbsp;on Saturday against &#8220;false&#8221; remarks by US President Donald Trump, who suggested advanced chips manufactured on the self-ruled island democracy were &#8220;made in China&#8221;.\n\n\n\nPhoto: Tom Grundy/HKFP.\n\n\n\nTrump was discussing US export controls on advanced semiconductors, a day after US Commerce Secretary Howard Lutnick faced criticism from senators over efforts to prevent Nvidia chips from reaching China.\n\n\n\n&#8220;The chips are made in the country that eve",
       "topic_url": "https://hongkongfp.com/2026/12/20/taiwan-rejects-donald-trumps-remarks-on-made-in-china-ai-chips/",
       "messages": [],
-      "generated_at": "2026-12-20T11:36:51.582754+00:00"
+      "generated_at": "2026-12-20T16:52:13.167443+00:00"
     }
   }
 }
