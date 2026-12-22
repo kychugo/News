@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-22T05:04:58.033692+00:00",
+  "generated_at": "2026-12-22T13:28:00.305949+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "Tai Po fire: 3 gov’t officers named in probe transferred to successor housing body",
-      "topic_url": "https://hongkongfp.com/2026/12/22/tai-po-fire-3-govt-officers-named-in-probe-transferred-to-successor-housing-body/",
-      "generated_at": "2026-12-22T05:04:43.534735+00:00"
+      "topic_title": "Driver killed after car plunges from Mid-Levels car park and bursts into flames",
+      "topic_url": "https://hongkongfp.com/2026/12/22/driver-killed-after-car-plunges-from-mid-levels-car-park-and-bursts-into-flames/",
+      "generated_at": "2026-12-22T13:27:45.446160+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "Tai Po fire: 3 gov’t officers named in probe transferred to successor housing body",
-      "topic_url": "https://hongkongfp.com/2026/12/22/tai-po-fire-3-govt-officers-named-in-probe-transferred-to-successor-housing-body/",
-      "generated_at": "2026-12-22T05:04:43.758995+00:00"
+      "topic_title": "Driver killed after car plunges from Mid-Levels car park and bursts into flames",
+      "topic_url": "https://hongkongfp.com/2026/12/22/driver-killed-after-car-plunges-from-mid-levels-car-park-and-bursts-into-flames/",
+      "generated_at": "2026-12-22T13:27:45.683690+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "Tai Po fire: 3 gov’t officers named in probe transferred to successor housing body",
-      "topic_summary": "Three officers named by the Tai Po fire investigative committee have been transferred to a new government body replacing their former unit, fuelling concerns that the overhaul is merely cosmetic.\n\n\n\nWang Fuk Court seen in the distance on April 20, 2026. Photo: Kyle Lam/HKFP.\n\n\n\nAndy Ku, Nick Yung and Amanda Lau &#8211; all previously civil servants at the Housing Bureau&#8217;s Independent Checking Unit (ICU) &#8211; have been transferred to its successor, the Public Housing Building Control Sec",
-      "topic_url": "https://hongkongfp.com/2026/12/22/tai-po-fire-3-govt-officers-named-in-probe-transferred-to-successor-housing-body/",
+      "topic_title": "Driver killed after car plunges from Mid-Levels car park and bursts into flames",
+      "topic_summary": "A driver has been killed after his vehicle crashed through a car park fence, flipped over and burst into flames in Hong Kong’s Mid-Levels, with a minibus narrowly escaping being hit by the falling car.\n\n\n\nA black vehicle falls from height on Robinson Road in Hong Kong&#8217;s Mid-Levels on December 22, 2026, killing the driver. Photo: Screenshot, via Siu Leung, Facebook.\n\n\n\nPolice said on Tuesday a minibus driver reported at 7.46am that, as he was driving along the westbound lane on Robinson Roa",
+      "topic_url": "https://hongkongfp.com/2026/12/22/driver-killed-after-car-plunges-from-mid-levels-car-park-and-bursts-into-flames/",
       "messages": [],
-      "generated_at": "2026-12-22T05:04:50.901284+00:00"
+      "generated_at": "2026-12-22T13:27:52.992696+00:00"
     },
     "zh": {
-      "topic_title": "Tai Po fire: 3 gov’t officers named in probe transferred to successor housing body",
-      "topic_summary": "Three officers named by the Tai Po fire investigative committee have been transferred to a new government body replacing their former unit, fuelling concerns that the overhaul is merely cosmetic.\n\n\n\nWang Fuk Court seen in the distance on April 20, 2026. Photo: Kyle Lam/HKFP.\n\n\n\nAndy Ku, Nick Yung and Amanda Lau &#8211; all previously civil servants at the Housing Bureau&#8217;s Independent Checking Unit (ICU) &#8211; have been transferred to its successor, the Public Housing Building Control Sec",
-      "topic_url": "https://hongkongfp.com/2026/12/22/tai-po-fire-3-govt-officers-named-in-probe-transferred-to-successor-housing-body/",
+      "topic_title": "Driver killed after car plunges from Mid-Levels car park and bursts into flames",
+      "topic_summary": "A driver has been killed after his vehicle crashed through a car park fence, flipped over and burst into flames in Hong Kong’s Mid-Levels, with a minibus narrowly escaping being hit by the falling car.\n\n\n\nA black vehicle falls from height on Robinson Road in Hong Kong&#8217;s Mid-Levels on December 22, 2026, killing the driver. Photo: Screenshot, via Siu Leung, Facebook.\n\n\n\nPolice said on Tuesday a minibus driver reported at 7.46am that, as he was driving along the westbound lane on Robinson Roa",
+      "topic_url": "https://hongkongfp.com/2026/12/22/driver-killed-after-car-plunges-from-mid-levels-car-park-and-bursts-into-flames/",
       "messages": [],
-      "generated_at": "2026-12-22T05:04:58.033659+00:00"
+      "generated_at": "2026-12-22T13:28:00.305909+00:00"
     }
   }
 }
