@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-22T13:28:00.305949+00:00",
+  "generated_at": "2026-12-22T18:47:19.408626+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "Driver killed after car plunges from Mid-Levels car park and bursts into flames",
-      "topic_url": "https://hongkongfp.com/2026/12/22/driver-killed-after-car-plunges-from-mid-levels-car-park-and-bursts-into-flames/",
-      "generated_at": "2026-12-22T13:27:45.446160+00:00"
+      "topic_title": "‘Victim of forced labour’: Sri Lankan domestic worker who worked 18 hours a day awarded over HK$1.9m in civil suit",
+      "topic_url": "https://hongkongfp.com/2026/12/22/victim-of-forced-labour-sri-lankan-domestic-worker-who-worked-18-hours-a-day-awarded-over-hk1-9m-in-civil-suit/",
+      "generated_at": "2026-12-22T18:47:03.620295+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "Driver killed after car plunges from Mid-Levels car park and bursts into flames",
-      "topic_url": "https://hongkongfp.com/2026/12/22/driver-killed-after-car-plunges-from-mid-levels-car-park-and-bursts-into-flames/",
-      "generated_at": "2026-12-22T13:27:45.683690+00:00"
+      "topic_title": "‘Victim of forced labour’: Sri Lankan domestic worker who worked 18 hours a day awarded over HK$1.9m in civil suit",
+      "topic_url": "https://hongkongfp.com/2026/12/22/victim-of-forced-labour-sri-lankan-domestic-worker-who-worked-18-hours-a-day-awarded-over-hk1-9m-in-civil-suit/",
+      "generated_at": "2026-12-22T18:47:03.889980+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "Driver killed after car plunges from Mid-Levels car park and bursts into flames",
-      "topic_summary": "A driver has been killed after his vehicle crashed through a car park fence, flipped over and burst into flames in Hong Kong’s Mid-Levels, with a minibus narrowly escaping being hit by the falling car.\n\n\n\nA black vehicle falls from height on Robinson Road in Hong Kong&#8217;s Mid-Levels on December 22, 2026, killing the driver. Photo: Screenshot, via Siu Leung, Facebook.\n\n\n\nPolice said on Tuesday a minibus driver reported at 7.46am that, as he was driving along the westbound lane on Robinson Roa",
-      "topic_url": "https://hongkongfp.com/2026/12/22/driver-killed-after-car-plunges-from-mid-levels-car-park-and-bursts-into-flames/",
+      "topic_title": "‘Victim of forced labour’: Sri Lankan domestic worker who worked 18 hours a day awarded over HK$1.9m in civil suit",
+      "topic_summary": "A domestic worker described by a judge as a victim of forced labour has been awarded over HK$1.9 million in a civil suit, more than a decade after being made to work 18 hours a day &#8211; including at her employer&#8217;s restaurant and office.\n\n\n\nDistrict Court in Wan Chai. File photo: HKFP.\n\n\n\nRankothpedi Durayalage Kamalawathi, a domestic worker from Sri Lanka, learned the outcome of her case on Monday. It comes more than a decade after her employment in Hong Kong, which spanned from 2012 to",
+      "topic_url": "https://hongkongfp.com/2026/12/22/victim-of-forced-labour-sri-lankan-domestic-worker-who-worked-18-hours-a-day-awarded-over-hk1-9m-in-civil-suit/",
       "messages": [],
-      "generated_at": "2026-12-22T13:27:52.992696+00:00"
+      "generated_at": "2026-12-22T18:47:11.666532+00:00"
     },
     "zh": {
-      "topic_title": "Driver killed after car plunges from Mid-Levels car park and bursts into flames",
-      "topic_summary": "A driver has been killed after his vehicle crashed through a car park fence, flipped over and burst into flames in Hong Kong’s Mid-Levels, with a minibus narrowly escaping being hit by the falling car.\n\n\n\nA black vehicle falls from height on Robinson Road in Hong Kong&#8217;s Mid-Levels on December 22, 2026, killing the driver. Photo: Screenshot, via Siu Leung, Facebook.\n\n\n\nPolice said on Tuesday a minibus driver reported at 7.46am that, as he was driving along the westbound lane on Robinson Roa",
-      "topic_url": "https://hongkongfp.com/2026/12/22/driver-killed-after-car-plunges-from-mid-levels-car-park-and-bursts-into-flames/",
+      "topic_title": "‘Victim of forced labour’: Sri Lankan domestic worker who worked 18 hours a day awarded over HK$1.9m in civil suit",
+      "topic_summary": "A domestic worker described by a judge as a victim of forced labour has been awarded over HK$1.9 million in a civil suit, more than a decade after being made to work 18 hours a day &#8211; including at her employer&#8217;s restaurant and office.\n\n\n\nDistrict Court in Wan Chai. File photo: HKFP.\n\n\n\nRankothpedi Durayalage Kamalawathi, a domestic worker from Sri Lanka, learned the outcome of her case on Monday. It comes more than a decade after her employment in Hong Kong, which spanned from 2012 to",
+      "topic_url": "https://hongkongfp.com/2026/12/22/victim-of-forced-labour-sri-lankan-domestic-worker-who-worked-18-hours-a-day-awarded-over-hk1-9m-in-civil-suit/",
       "messages": [],
-      "generated_at": "2026-12-22T13:28:00.305909+00:00"
+      "generated_at": "2026-12-22T18:47:19.408597+00:00"
     }
   }
 }
