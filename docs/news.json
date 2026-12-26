@@ -300,7 +300,7 @@
     "lang": "en"
   },
   {
-    "title": "影片 最初1000天 節目 6小時前",
+    "title": "影片 最初1000天 節目 9小時前",
     "link": "https://news.tvb.com/tc/programme/150/episode/13697-最初1000天",
     "summary": "",
     "published": "",
@@ -310,7 +310,7 @@
     "lang": "zh"
   },
   {
-    "title": "影片 2026國際大事回顧 節目 7小時前",
+    "title": "影片 2026國際大事回顧 節目 10小時前",
     "link": "https://news.tvb.com/tc/programme/153/episode/13701-2026國際大事回顧",
     "summary": "",
     "published": "",
@@ -318,6 +318,46 @@
     "source": "TVB News (無綫新聞)",
     "source_url": "https://news.tvb.com/tc",
     "lang": "zh"
+  },
+  {
+    "title": "The clock is ticking for Western tech to lock in a stake in China’s future",
+    "link": "https://www.scmp.com/opinion/china-opinion/article/3379037/clock-ticking-western-tech-lock-stake-chinas-future",
+    "summary": "At the recent Zhuhai air show, China displayed the C919 and models of the developing C929, alongside the domestic engines designed for them: the CJ-1000A and the more powerful CJ-2000 series.\nThe same period saw intensified US debates over further restrictions on advanced chips and Nvidia’s access to the Chinese market, even as Chinese companies continued to gain share in domestic artificial intelligence (AI) accelerators.\nThese developments point to a larger transformation. For decades, Western...",
+    "published": "Sat, 26 Dec 2026 21:30:06 +0000",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/f3d40449-844d-43f9-8136-3e479c50ff90_aec387f6.jpg?itok=nznsYBJX&v=1798000117",
+    "source": "South China Morning Post",
+    "source_url": "https://www.scmp.com/",
+    "lang": "en"
+  },
+  {
+    "title": "Man kills 4, including 3 children, in Florida stabbing",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing",
+    "summary": "A man stabbed a woman and three children to death in a Florida flat on Saturday morning and then tried to kill himself, police said. Two other children survived and are being treated at a hospital.\nThe man also survived what police said were self-inflicted stab wounds and remains at a hospital.\nSt Petersburg Assistant Police Chief Mike Kovacsev told local media at the scene that the man called the emergency services at around 6am local time on Saturday and said he would kill his family at the...",
+    "published": "Sat, 26 Dec 2026 20:24:59 +0000",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/bb54eda9-8d21-4c25-9390-f72f4d5bdf66_21ff048d.jpg?itok=u_Fpkk1u&v=1798316544",
+    "source": "South China Morning Post",
+    "source_url": "https://www.scmp.com/",
+    "lang": "en"
+  },
+  {
+    "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+    "link": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+    "summary": "A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said on Saturday.\nThe incident happened at the state house of the state government where locals were gathered to receive a food handout. This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar.\n“We lost 20 women because of the pushing and...",
+    "published": "Sat, 26 Dec 2026 19:56:06 +0000",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/15e4c47d-0001-4cbd-ae91-e5e7f3b5c255_fce8d839.jpg?itok=jGW2xgzc&v=1798312985",
+    "source": "South China Morning Post",
+    "source_url": "https://www.scmp.com/",
+    "lang": "en"
+  },
+  {
+    "title": "US military tight-lipped after warship spotted off Cuba’s coast",
+    "link": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+    "summary": "The US military shared little information when asked about a US warship spotted off the coast of Cuba, according to a US media report on Saturday.\n“US Southern Command is conducting a series of maritime and amphibious training events in the Caribbean, including in the vicinity of US Naval Station Guantanamo Bay, Cuba,” the regional command told broadcaster ABC News.\nThe US Southern Command (Southcom) statement echoed one made days earlier, saying that the exercises involved a range of possible...",
+    "published": "Sat, 26 Dec 2026 19:13:34 +0000",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/b8a6515a-ba9d-4408-8784-6e761582f014_5e202dde.jpg?itok=m0FELbWy&v=1798311515",
+    "source": "South China Morning Post",
+    "source_url": "https://www.scmp.com/",
+    "lang": "en"
   },
   {
     "title": "Brazil’s Lula to return to Davos after 20 years in push for multilateralism",
@@ -430,6 +470,156 @@
     "lang": "en"
   },
   {
+    "title": "U.S. warship spotted near Cuba as Trump weighs military action - NBC News",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1Rlby1iS1lJLVVmbTlpUkhjaUNOOGV6SjdzaEVrT0dhbmY0aWVGWkMwLWd0dkRTUDhxRVVVLWVwbEczTjBISHZtMlZPcW04cVdPWU4tTDh1V1p5ajMxNXJkeW8wWlBIOTIyZnItY3dvSnFvR2dLbjFsNTYzNWt3ejZOWXIwa0NWTDVmMzNmZGlHY3I4d2ZUbXNlYVREQ0U?oc=5",
+    "summary": "U.S. warship spotted near Cuba as Trump weighs military action&nbsp;&nbsp;NBC NewsUS flexes military muscle amid talk of potential Cuba attack&nbsp;&nbsp;CNNUS ambassador says Cuba's regime is 'shaky' as military activity draws attention&nbsp;&nbsp;BBCUS warship spotted off Cuba as fears of military strike mount&nbsp;&nbsp;ReutersTrump aides ramp up Cuba rhetoric as U.S. calls military movement routine&nbsp;&nbsp;The Washington Post",
+    "published": "Sat, 26 Dec 2026 20:58:34 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+    "summary": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends&nbsp;&nbsp;ReutersZelensky warns of more Russian attacks after strikes on Kyiv leave large swaths without water, power&nbsp;&nbsp;CNNKyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended&nbsp;&nbsp;The HillRussia hits Kyiv with missiles after Christmas truce ends, killing 1&nbsp;&nbsp;PBSRussian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations&nbsp;&nbsp;AP News",
+    "published": "Sat, 26 Dec 2026 17:35:47 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "Trump administration warns American tourists of reported Christmas ban in Maldives - Fox News",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjRSLWk5S21yejZnUUpGbnZuTWg2Y0lwdER6M2tLd0c4WjFjbG1XcDZMbnVicFFuZzRONE1welR6cUs0NE1sQjN1ZlFWeks4TEEyRE9ISWFfOW0tckczZExUbUtibkxwazVmdU95UF9aclBuckxJaWYtS21qa09fZmp3QkNXemFNUnlqcnJxclBnYUd4WkJnNWQySlBsaFV5V3RNbGJDOFB1WFnSAbABQVVfeXFMTkpJZTZPU3pIeGZSVXFXQTVzeWgyYTVpZUl2V3BScEstZ1N6Q0tHOFZINEE4a1p1cGJzUmhnMWd5SU5TSVF0Q0RhV1YydmJsaHRIeEJSOVJSQ0RkOGxuRS1URm5YMHNLbU81NXZ1YlMwQTNpNUVpc2pLNUxRczFKOWwxVVFFUkhQcjBucERVQW1BakJ2OWMzdVZTbklCNFA0REFaSlhITThSR0RqZ254OC0?oc=5",
+    "summary": "Trump administration warns American tourists of reported Christmas ban in Maldives&nbsp;&nbsp;Fox NewsMaldives reassures tourists over Christmas celebrations after ban drew criticism&nbsp;&nbsp;ReutersMaldives’ Tourism Boss Tries to Placate Visitors After Order Banning Christmas Celebrations&nbsp;&nbsp;Yahoo‘Contrary to Islamic faith’: Maldives orders Christmas festivities shut down&nbsp;&nbsp;EWTN NewsMaldives bans Christmas celebrations&nbsp;&nbsp;The Telegraph",
+    "published": "Sat, 26 Dec 2026 16:36:45 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "Iraq authorities vow to respond ‘with iron fist’ after pro-Iran group threatens US embassy - The Times of Israel",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRWMyZURablpMb2YwV0VDbk1KV1RERWRpQzA3REllUW1wbzY2ak5sTGpBU0tDYWdVWEI3RkY0LVhCb25xQ3hsSUg2UHJOM1RCWDdtdG9ydXZkSUJFSllET2FVZ1dXdUpwaEJXb09QM2c5X3ZFWldBUGRUVVFVWlh6TU5ndUY2ZlFySlEwZEtFN2FMOEpYbXNndUxzRDBWSEFZT0NTVDJpSVc2aXBWVU1yLWdJWEJqQTZvdVBN0gHAAUFVX3lxTE05YlFKX3c1TEgwUTdqWGRueEJJaHBUTDBPM1B5SjZDakFMdDB6LUJQWTVDQjlpbk12UGJMdGZKLU1BWjJ3S3c4ckFPNkJMNEhkWWZUNGFzTndrNnlpS09VZEdfSW1lbE5xN0xyakNEV2JFdlNSQWhEbFBydVM0UjBRQ2xxV2phaW80TFNJbzVqVHRrTlljTFA5R0lWLU5FbEt5Q09qWEVSemZ6V0JWWWVWT2VxUW8zUVdkVUJWa2JLUg?oc=5",
+    "summary": "Iraq authorities vow to respond ‘with iron fist’ after pro-Iran group threatens US embassy&nbsp;&nbsp;The Times of IsraelIran war live: Kataib Hezbollah issues warning over US embassy in Baghdad&nbsp;&nbsp;Al JazeeraIraq puts security forces on highest alert after militia threat&nbsp;&nbsp;ReutersLive - Iran-backed groups raise regional tensions as Iraq pushes back against militias&nbsp;&nbsp;Iran InternationalIraqi militia warns residents near U.S. embassy to move, sparking Baghdad clampdown&nbsp;&nbsp;NBC News",
+    "published": "Sat, 26 Dec 2026 16:08:58 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts - AP News",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTFp1X3R5cktqd3M2SkNlbjRjd19nWjZEQlRBcndGOFRnb21xZGFDSk9Iek9zWlN6VXBjUkEtM3Y2ejFZMXhDdTZVNVFzUGRKNlNIeXVNT1A5RDQ1UnBhM3FFdUxNQnFSMktVd2tKV2VKbElWbl9UeWdsN0xPUjN4Z1pXMktSRHZr?oc=5",
+    "summary": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts&nbsp;&nbsp;AP NewsNor’easter to renew rain, snow and wind threats in wake of Christmas week storm&nbsp;&nbsp;CNNPowerful Northeast storm expected to impact travel&nbsp;&nbsp;ABC News - Breaking News, Latest News and VideosNext storm system looks to bring more rain, winds to New England on Monday&nbsp;&nbsp;The Boston GlobePotential nor'easter could cause another holiday travel headache&nbsp;&nbsp;CBS News",
+    "published": "Sat, 26 Dec 2026 17:37:00 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "4 dead, including 3 children, in St. Pete domestic violence stabbing - Tampa Bay 28",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FUbldvMHNFOTgyYVNkYlluWFppLWxvMUc4YzNONGZOM2kxeVlMQmZBQmxaQ0lCWFA3Z2VxUTVzTFlUOXhvUlBLQThDbDY1WXN1MEY1T0p6T1V3SkwzSmpsVnN2cC1STXNiQUF1emotVzBjZXR2bjFaOTVJdzBuZlNhMDNsQ1NyRXhJaFkzR2Nsd2ZEc1cxM1NIYVlGa0ZXaHRwcERHRTFRZlpfblZTQjdfZ0h4bkh6cWRuSjlZM1FuS21mX2M4d202NA?oc=5",
+    "summary": "4 dead, including 3 children, in St. Pete domestic violence stabbing&nbsp;&nbsp;Tampa Bay 283 young children and a woman killed in Florida apartment stabbing, police say&nbsp;&nbsp;CNNThree children are among 4 killed in a stabbing at an apartment in Florida&nbsp;&nbsp;CBS NewsWoman, 3 children found dead at St. Petersburg apartment complex: police&nbsp;&nbsp;WFLAFour dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say&nbsp;&nbsp;NBC News",
+    "published": "Sat, 26 Dec 2026 18:41:14 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp - NPR",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEVFN3l4blp6cllDX0JqOEYxRUdGbm9SdG96MHlfV3ZVek9aVlhCSzhaZnVNSXdUT3hFLTd6T0tOV1VTanNzZ0tEYk9PUWpLcGMwWTFLaENSd2kzZFQtSloyN200dlcyOUtIRnY1S0VtY2FMNmNjcjZZRDlrWDAtU214VWlsRjRFUmNqdl81Y25CN3h5blNkamRJNGpkR0NYNXpUbWRjUVhUY2NQYzV3dU9tMVVUUHJVUlhKYzBaYjlza3dHLV9ydFdB?oc=5",
+    "summary": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp&nbsp;&nbsp;NPRStorms are still disrupting travel as the holidays provide no break from winter’s grasp&nbsp;&nbsp;AP NewsMore storms threaten post-Christmas travel, with 50 million under flood alerts in the East&nbsp;&nbsp;YahooWinter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers&nbsp;&nbsp;CBS NewsFlights canceled and thousands without power as storms stretch into Christmas Day&nbsp;&nbsp;NBC News",
+    "published": "Fri, 25 Dec 2026 18:50:32 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "'It’s a dire situation right now': Raman's Hollywood challenge - Politico",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BaVFpcWhtRkRwMlFCWnA1cldBTnlvY1JyWVgyZjBkWl8wQ2tQb3NCVXZ6MGFaT3J3SEw2a0RnN3ZtUXAyZldrUmE4aWRiVGQ3My1MbTJIZkpxdjZiUTRHQWNRRVFsX0p2RkZCaWNkY2F6MWdQZzJPU0d4aw?oc=5",
+    "summary": "'It’s a dire situation right now': Raman's Hollywood challenge&nbsp;&nbsp;PoliticoHollywood, labor unions and trade groups helped bankroll Raman’s inauguration events&nbsp;&nbsp;Los Angeles TimesHollywood titans poured big bucks into LA Mayor Nithya Raman’s inauguration party&nbsp;&nbsp;New York PostHindu Prayer Marks Nithya Raman’s Inauguration As Los Angeles Mayor – Hindu Press International&nbsp;&nbsp;Hinduism TodayUnions and Corporations Fund Raman Los Angeles Inauguration&nbsp;&nbsp;cwibc.co.id",
+    "published": "Sat, 26 Dec 2026 15:00:00 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "Live Northern California storm impact updates: Sierra chain controls; Valley wind advisory - KCRA",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0VNUWxiZUpRZGxpZlljTG5DT1VlTlNqNmxQWkNZMmE4UnhVX1RfWFVqVnQ2UkdUdTktU0RGMUdUYTVVYnBQRnNWckM5ZEg2N1BLVlBVM1Fmd3hRY2huWEo0enBlS1JsX19sU1RoQjBpUnRKRVJrdHVMWVJjdVFjOWtOcHlvYnRUd2tNZFU1REQtc0RO?oc=5",
+    "summary": "Live Northern California storm impact updates: Sierra chain controls; Valley wind advisory&nbsp;&nbsp;KCRANorthern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday&nbsp;&nbsp;KCRALake Tahoe hit with avalanche warning as fierce weekend storm unleashes heavy snow and howling winds&nbsp;&nbsp;YahooTracking a strong weekend storm and its impacts in the valley and the Sierra | NevadaWX 2Go | 2news.com&nbsp;&nbsp;KTVNChristmas Day brings a break in Northern California storms. What’s ahead for travelers&nbsp;&nbsp;Sacramento Bee",
+    "published": "Sat, 26 Dec 2026 17:57:00 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "Los Angeles speed cameras begin issuing fines as warning period ends; here's how an app alerts drivers - ABC7 Los Angeles",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObUgtNDB2WUxPNVlyNmQ1dzNwNUxVN3NEa1dBQlJ5WGxCeWsyNFRMZENoQmJLS29zYVVMbmxPR0JacUQ4cXYtWEFEeTV1V1dlRlY3VVVsWkpiQjNlX194SGc4LXRMcjJ5Zl9hYUhTaUtZZ0hGbGhWSFJQRF9kVHJNNTdJMWRneWM3WmMwUDZ0MXpEbm9PVnctZWtDc01HQdIBowFBVV95cUxQR1lobkQ3QTVZQTJrX0JUY1drbVljUlRhR3F1VGNGZ0RUdjNPUUN0SHA4eXhtMFJ2aUstbzdwS1A5MUdEdExxVnA1eWtIX3hIWkRsMEZWaWpDZHkzZE1uUlN3NWxqSzNjX1JfNXB1Rjk2VGNBNmdjSDlldGdvNzRhTGVsNjVUUEp5X2RZUFMzY3dGWkZkbmtyNWhNSnA4UVJ2ckNV?oc=5",
+    "summary": "Los Angeles speed cameras begin issuing fines as warning period ends; here's how an app alerts drivers&nbsp;&nbsp;ABC7 Los AngelesLos Angeles speed cameras begin issuing tickets to drivers, with fines up to $500&nbsp;&nbsp;KTLANew cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?&nbsp;&nbsp;Los Angeles TimesLos Angeles speed camera fines now in effect—up to $500&nbsp;&nbsp;FOX 11 Los AngelesWarning period's over, folks. Some of LA’s new speed cameras will issue tickets Saturday&nbsp;&nbsp;LAist",
+    "published": "Sat, 26 Dec 2026 17:20:30 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE?oc=5",
+    "summary": "Israeli attacks on Gaza kill at least 11 Palestinians, including child&nbsp;&nbsp;Al JazeeraIsraeli fire kills at least 4 people in Gaza, and other Mideast news&nbsp;&nbsp;NPRIsraeli strikes in Gaza kill nine, including child, Hamas says official killed&nbsp;&nbsp;Reuters10 said killed in Gaza; IDF says it struck terrorists, including top Hamas commander&nbsp;&nbsp;The Times of IsraelIsraeli forces kill 11 people in Gaza - emergency workers&nbsp;&nbsp;RTE.ie",
+    "published": "Sat, 26 Dec 2026 19:50:09 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed - AP News",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
+    "summary": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed&nbsp;&nbsp;AP NewsTwo women killed in Riyadh by shrapnel from intercepted Houthi missile&nbsp;&nbsp;ReutersTwo women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says&nbsp;&nbsp;CNNMissile debris kills two women in Riyadh as Yemen fighting intensifies&nbsp;&nbsp;Al JazeeraSaudi-led coalition intercepts Houthi missile as Iran-backed group claims attacks&nbsp;&nbsp;The Times of Israel",
+    "published": "Sat, 26 Dec 2026 17:32:20 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTgxWHhjbXBMWHlYM1ZUd21fT3RBZWVoeFdrWXB0Vm82cHVreXluT0puODJkMUdZTFVBMUIwbTVsc1dPTGNCSHNOZTJFWlZPQV9FRVhRVTNsTHlwUE5oY1ZRV2hDLWpOQ0tlZXZZU2Qwc1FhVDBTWUhUaUc0bmpMd3JvUHBkcE5NQkpKNWZkZzM1R3ZIa1E?oc=5",
+    "summary": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel&nbsp;&nbsp;The New York TimesIsraeli leader warns against ‘immediate threat’ as latest anti-government protest begins&nbsp;&nbsp;NBC NewsLive updates • Thousands of pro-Netanyahu rioters block Tel Aviv highway, yell 'Death to Arabs'&nbsp;&nbsp;HaaretzPolice brace for renewed violence ahead of right-wing anti-government rally in Tel Aviv | LIVE BLOG&nbsp;&nbsp;i24NEWSPro-Netanyahu protesters clash with Israeli police, set fires&nbsp;&nbsp;Yahoo",
+    "published": "Sat, 26 Dec 2026 11:49:49 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "Boko Haram attack kills dozens of Chadian soldiers - NPR",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmpQZ0laZzVJNGhpRk5Mc3RxMU5SM0czSS1DSFZFd1BSa19USXR6eEtfQlh2ZXRLQm9SQXo2dEJ2UVVId2pRX3E0MzRKaXZFUjRKSDZNdmM5Rnh0Ny1nZ29VMXN3U3NaSkx4ajJFLXp4dFZoc3ViRVdmVEZuLVE2YWxZMDdiTjB6dXdKeVdQTWRxdzJtYkZ1bw?oc=5",
+    "summary": "Boko Haram attack kills dozens of Chadian soldiers&nbsp;&nbsp;NPRA Boko Haram raid kills 56 Chadian soldiers&nbsp;&nbsp;AP NewsBoko Haram kills 56 Chad soldiers near Niger border, army says&nbsp;&nbsp;BBCChad President Deby says Boko Haram militants who killed 56 fled to Niger&nbsp;&nbsp;ReutersBoko Haram kills 56 Chadian soldiers amid surge in jihadist violence&nbsp;&nbsp;The Guardian",
+    "published": "Sat, 26 Dec 2026 11:32:03 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
+    "title": "Meet the coders searching for AI-proof careers in unexpected places - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUhKSjIwZ19fQnFrWTRPVjd2RzlNV0R1WFMxQVNSQzN6VXV4S2ZFd0lUYmFRRkMtdHhkMU1zYnZaZG85ejd1SkxWYnRoM2s4SXhWR0NndFEtSTFBLW44TXpGVEVVdWhNNTF1TjctQlBsV2RqeVhYMV9EZDlnNk1wU2p3MnJEZFJ3TlE3OC1zbw?oc=5",
+    "summary": "Meet the coders searching for AI-proof careers in unexpected places&nbsp;&nbsp;Business InsiderSoftware engineers are having an identity crisis: ‘No one here is writing code anymore’&nbsp;&nbsp;MarketWatchThe Blogs: Software Is Dead&nbsp;&nbsp;The Times of IsraelAtlassian & Konnectile event: Beyond Vibe Coding: Leading AI-Native Engineering Teams&nbsp;&nbsp;Superpower DailyAMC Bridge Shifts Engineering Skills Beyond AI Coding&nbsp;&nbsp;cwibc.co.id",
+    "published": "Sat, 26 Dec 2026 10:00:00 GMT",
+    "image": "",
+    "source": "Google News (US)",
+    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "lang": "en"
+  },
+  {
     "title": "China reportedly buys Russian Il-78MK-90A flying tankers as PLA Air Force expands range",
     "link": "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range",
     "summary": "The Chinese air force has reportedly ordered upgraded Russian Il-78MK-90A aerial refuelling tankers as Beijing seeks to extend the range and endurance of its growing fleet of warplanes.\nThis comes amid a broader push by the People’s Liberation Army to strengthen its logistical capabilities to sustain increasingly lengthy operations far from home shores, including the construction of larger naval replenishment ships.\nDefence intelligence outlet Janes, citing an unnamed Russian industry source,...",
@@ -510,36 +700,6 @@
     "lang": "en"
   },
   {
-    "title": "4 dead, including 3 children, in St. Pete domestic violence stabbing - Tampa Bay 28",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FUbldvMHNFOTgyYVNkYlluWFppLWxvMUc4YzNONGZOM2kxeVlMQmZBQmxaQ0lCWFA3Z2VxUTVzTFlUOXhvUlBLQThDbDY1WXN1MEY1T0p6T1V3SkwzSmpsVnN2cC1STXNiQUF1emotVzBjZXR2bjFaOTVJdzBuZlNhMDNsQ1NyRXhJaFkzR2Nsd2ZEc1cxM1NIYVlGa0ZXaHRwcERHRTFRZlpfblZTQjdfZ0h4bkh6cWRuSjlZM1FuS21mX2M4d202NA?oc=5",
-    "summary": "4 dead, including 3 children, in St. Pete domestic violence stabbing&nbsp;&nbsp;Tampa Bay 283 young children and a woman killed in Florida apartment stabbing, police say&nbsp;&nbsp;CNNFour killed, including three children, in stabbing in Florida apartment&nbsp;&nbsp;WPLG Local 10Woman, 3 children found dead at St. Petersburg apartment complex: police&nbsp;&nbsp;WFLAFour dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say&nbsp;&nbsp;NBC News",
-    "published": "Sat, 26 Dec 2026 16:10:18 GMT",
-    "image": "",
-    "source": "Google News (US)",
-    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
-    "lang": "en"
-  },
-  {
-    "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp - NPR",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEVFN3l4blp6cllDX0JqOEYxRUdGbm9SdG96MHlfV3ZVek9aVlhCSzhaZnVNSXdUT3hFLTd6T0tOV1VTanNzZ0tEYk9PUWpLcGMwWTFLaENSd2kzZFQtSloyN200dlcyOUtIRnY1S0VtY2FMNmNjcjZZRDlrWDAtU214VWlsRjRFUmNqdl81Y25CN3h5blNkamRJNGpkR0NYNXpUbWRjUVhUY2NQYzV3dU9tMVVUUHJVUlhKYzBaYjlza3dHLV9ydFdB?oc=5",
-    "summary": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp&nbsp;&nbsp;NPRWinter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers&nbsp;&nbsp;CBS NewsMore storms threaten post-Christmas travel, with 50 million under flood alerts in the East&nbsp;&nbsp;NBC NewsThousands of flights disrupted, power cut due to US storms: The latest&nbsp;&nbsp;Al JazeeraHow much rain has fallen in New York, New Jersey and Connecticut during Christmas Eve storm?&nbsp;&nbsp;FOX 5 New York",
-    "published": "Fri, 25 Dec 2026 18:50:32 GMT",
-    "image": "",
-    "source": "Google News (US)",
-    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
-    "lang": "en"
-  },
-  {
-    "title": "'It’s a dire situation right now': Raman's Hollywood challenge - Politico",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BaVFpcWhtRkRwMlFCWnA1cldBTnlvY1JyWVgyZjBkWl8wQ2tQb3NCVXZ6MGFaT3J3SEw2a0RnN3ZtUXAyZldrUmE4aWRiVGQ3My1MbTJIZkpxdjZiUTRHQWNRRVFsX0p2RkZCaWNkY2F6MWdQZzJPU0d4aw?oc=5",
-    "summary": "'It’s a dire situation right now': Raman's Hollywood challenge&nbsp;&nbsp;PoliticoHollywood, labor unions and trade groups helped bankroll Raman’s inauguration events&nbsp;&nbsp;Los Angeles TimesHollywood titans poured big bucks into LA Mayor Nithya Raman’s inauguration party&nbsp;&nbsp;New York PostHindu Prayer Marks Nithya Raman’s Inauguration As Los Angeles Mayor – Hindu Press International&nbsp;&nbsp;Hinduism TodayUnions and Corporations Fund Raman Los Angeles Inauguration&nbsp;&nbsp;cwibc.co.id",
-    "published": "Sat, 26 Dec 2026 16:00:00 GMT",
-    "image": "",
-    "source": "Google News (US)",
-    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
-    "lang": "en"
-  },
-  {
     "title": "Brooklyn mom, dad, two brothers die in upstate NY crash before Christmas - Gothamist",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGVERlJHcExGOExYbTdTQm02Qm14RkZ1WUprZ3pRZFlBUEU0SUZNc0xOdFFJdFIyOGRSc1NlRVVkNVh1TVlJOFU0RFg5RFg5UHZwY3JEVU5NVmVpOC1qZVk5VzhuQ2tBeFYzVlYxbFIzd2VHMDI0dE43RlRpTFpPbngwaVE0YmRybnIzVFhIZXRKYXJpTFZzcjlwT2RJQQ?oc=5",
     "summary": "Brooklyn mom, dad, two brothers die in upstate NY crash before Christmas&nbsp;&nbsp;Gothamist4 killed heading home to Brooklyn after son's wrongful arrest in Lewis County&nbsp;&nbsp;ABC7 New YorkNew York family killed in car crash while driving wrongly accused son home from jail&nbsp;&nbsp;NBC NewsSon loses parents, brothers in NY crash before Christmas: NYSP&nbsp;&nbsp;PIX11Wrongfully accused man killed in NY car crash, hours after being freed&nbsp;&nbsp;NJ.com",
@@ -550,40 +710,10 @@
     "lang": "en"
   },
   {
-    "title": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts - AP News",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTFp1X3R5cktqd3M2SkNlbjRjd19nWjZEQlRBcndGOFRnb21xZGFDSk9Iek9zWlN6VXBjUkEtM3Y2ejFZMXhDdTZVNVFzUGRKNlNIeXVNT1A5RDQ1UnBhM3FFdUxNQnFSMktVd2tKV2VKbElWbl9UeWdsN0xPUjN4Z1pXMktSRHZr?oc=5",
-    "summary": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts&nbsp;&nbsp;AP NewsNext storm system looks to bring more rain, winds to New England on Monday&nbsp;&nbsp;The Boston GlobeEast Coast storm may become bomb cyclone with winds, flooding&nbsp;&nbsp;The Weather ChannelNortheast Faces Heavy Rain and Some Snow on the Heels of Holiday Storm&nbsp;&nbsp;The New York TimesSuper El Niño-fueled nor'easter targets 60M+ with rain, snow as forecasters monitor bomb cyclone potential&nbsp;&nbsp;FOX Weather",
-    "published": "Sat, 26 Dec 2026 17:37:00 GMT",
-    "image": "",
-    "source": "Google News (US)",
-    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
-    "lang": "en"
-  },
-  {
-    "title": "Northern California storm impacts: More rain and snow impact travel Saturday - KCRA",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0VNUWxiZUpRZGxpZlljTG5DT1VlTlNqNmxQWkNZMmE4UnhVX1RfWFVqVnQ2UkdUdTktU0RGMUdUYTVVYnBQRnNWckM5ZEg2N1BLVlBVM1Fmd3hRY2huWEo0enBlS1JsX19sU1RoQjBpUnRKRVJrdHVMWVJjdVFjOWtOcHlvYnRUd2tNZFU1REQtc0RO?oc=5",
-    "summary": "Northern California storm impacts: More rain and snow impact travel Saturday&nbsp;&nbsp;KCRANorthern California storms bring heavy rain, Sierra snow and gusty winds starting Saturday&nbsp;&nbsp;KCRAWinter storm disrupts holiday travel across Northern California&nbsp;&nbsp;San Francisco ChronicleWinter Storm Warnings: Up to 24 Inches of Snow and 90 MPH Gusts on Saturday&nbsp;&nbsp;AutoblogChristmas Day brings a break in Northern California storms. What’s ahead for travelers&nbsp;&nbsp;Sacramento Bee",
-    "published": "Sat, 26 Dec 2026 16:15:00 GMT",
-    "image": "",
-    "source": "Google News (US)",
-    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
-    "lang": "en"
-  },
-  {
     "title": "Two crowd crushes at Christmas events in Nigeria leave dozens dead - CNN",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUGhBQjJwVXRpRV95aTlNa3ctcVlTcHFaSFk3MmI4S25SMmg1Qk95TVQzQldfXzl6R1pmVl96eE4yVWNtN2FvTzVRVlJxMEdaUF9OdmtkcjRZTndGUGxQWE5XeVNMOFVpMlA2RXVwWGFMaklVTjRydVMtejk?oc=5",
     "summary": "Two crowd crushes at Christmas events in Nigeria leave dozens dead&nbsp;&nbsp;CNNAt Least 19 Killed During Christmas Day Stampede in Nigeria&nbsp;&nbsp;The New York Times20 women killed in second Nigeria stampede during Christmas food distribution&nbsp;&nbsp;PBSAt least 20 dead as Nigeria suffers second Christmas crush in two days&nbsp;&nbsp;Al JazeeraCrowd crush kills 19 in Nigeria after false report of Christmas food handout&nbsp;&nbsp;Reuters",
     "published": "Sat, 26 Dec 2026 16:05:05 GMT",
-    "image": "",
-    "source": "Google News (US)",
-    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
-    "lang": "en"
-  },
-  {
-    "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl - Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE?oc=5",
-    "summary": "Israeli attacks on Gaza kill at least four Palestinians, wound girl&nbsp;&nbsp;Al JazeeraIsraeli strikes in Gaza kill eight people, Palestinian officials say&nbsp;&nbsp;Reuters4 reportedly killed in Gaza; IDF identifies 2 as terror operatives who crossed Yellow Line&nbsp;&nbsp;The Times of IsraelIsraeli fire kills at least 4 people in Gaza, and other Mideast news&nbsp;&nbsp;NPRAirstrikes pound three locations in Gaza after Israel tells residents to evacuate&nbsp;&nbsp;Yahoo",
-    "published": "Sat, 26 Dec 2026 13:19:18 GMT",
     "image": "",
     "source": "Google News (US)",
     "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
@@ -730,16 +860,6 @@
     "lang": "en"
   },
   {
-    "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTgxWHhjbXBMWHlYM1ZUd21fT3RBZWVoeFdrWXB0Vm82cHVreXluT0puODJkMUdZTFVBMUIwbTVsc1dPTGNCSHNOZTJFWlZPQV9FRVhRVTNsTHlwUE5oY1ZRV2hDLWpOQ0tlZXZZU2Qwc1FhVDBTWUhUaUc0bmpMd3JvUHBkcE5NQkpKNWZkZzM1R3ZIa1E?oc=5",
-    "summary": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel&nbsp;&nbsp;The New York TimesPolice to send 2,000 officers, some 250 undercover, to right-wing protest in Tel Aviv - report&nbsp;&nbsp;The Jerusalem PostOver 130 former lawmakers, including 2 ex-PMs, condemn anti-Arab ‘violence and pogroms’&nbsp;&nbsp;The Times of IsraelPolice brace for renewed violence ahead of right-wing anti-government rally in Tel Aviv | LIVE BLOG&nbsp;&nbsp;i24NEWSOpinion | Israel, meet your 'few bad apples'&nbsp;&nbsp;Haaretz",
-    "published": "Sat, 26 Dec 2026 11:49:49 GMT",
-    "image": "",
-    "source": "Google News (US)",
-    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
-    "lang": "en"
-  },
-  {
     "title": "Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.” - 24/7 Wall St.",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWRHSmstS045TDR1SU5jSHNDX0NMVE1kLWpia0lmV19yZ0QyMDBTU3pqOURCazBKT3kxZ1VOX19OVHdoZkwzUmdjZzlHNnE4dmJMX2hieGx2UlRuNnlCLXAyeEhpelQ0UVQwamhMYTc0VnlXTXRoZEp5NERWNExtd25jdEwwZmQ0Qk9sNnJDcGFVeTdyZF96ZEROSjJMQld0Z3ZsemJGUEJXZEhXTzJOTVItOGJOd1hfUFh2SHZn?oc=5",
     "summary": "Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.”&nbsp;&nbsp;24/7 Wall St.China warns of \"chaos\" if Trump signs chip exports bill&nbsp;&nbsp;AxiosTrump says he’ll sign bill restricting export of advanced chips&nbsp;&nbsp;CNNTrump says he'll sign chip export control bill that Congress passed unanimously&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs&nbsp;&nbsp;The New York Times",
@@ -797,16 +917,6 @@
     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/bee23999-4ceb-4331-9073-372bfc1f4b03_80a7a031.jpg?itok=sksSGH_j&v=1798269355",
     "source": "South China Morning Post",
     "source_url": "https://www.scmp.com/",
-    "lang": "en"
-  },
-  {
-    "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-    "summary": "Russia attacks Kyiv after Christmas ceasefire, one person killed&nbsp;&nbsp;ReutersRussia Hammers Kyiv After Christmas Cease-Fire Ends&nbsp;&nbsp;The New York TimesRussian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires&nbsp;&nbsp;ABC News - Breaking News, Latest News and VideosRussia hits Kyiv after Christmas truce ends as Finland probes suspected Russian airspace breach&nbsp;&nbsp;AP NewsKyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended&nbsp;&nbsp;The Hill",
-    "published": "Sat, 26 Dec 2026 12:02:44 GMT",
-    "image": "",
-    "source": "Google News (US)",
-    "source_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
     "lang": "en"
   },
   {
@@ -2450,16 +2560,6 @@
     "lang": "en"
   },
   {
-    "title": "Despite a turbulent 12 months, Islamic Republic exudes control",
-    "link": "https://asiatimes.com/2026/12/despite-a-turbulent-12-months-islamic-republic-exudes-control/",
-    "summary": "On December 28, 2025, shopkeepers in Tehran’s Grand Bazaar pulled down their shutters. The Iranian rial had fallen to a new low of 1.45 million to the American dollar, and soaring prices and the cost of living pushed small business proprietors into action. Their strike was the opening act in what has become one of [&#8230;]\nThe post Despite a turbulent 12 months, Islamic Republic exudes control appeared first on Asia Times.",
-    "published": "Wed, 23 Dec 2026 19:24:16 +0000",
-    "image": "https://i0.wp.com/asiatimes.com/wp-content/uploads/2026/12/images-2-1-e1797951468443.jpeg?fit=1024%2C674&amp;ssl=1",
-    "source": "Asia Times",
-    "source_url": "https://asiatimes.com/",
-    "lang": "en"
-  },
-  {
     "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
     "link": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
     "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months.\n“I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News.\n“I’m not going to do a veto,” Trump added, saying that he would sign the legislation “soon, as it gets sent to me.”\nThe US and China agreed on Wednesday to...",
@@ -3745,26 +3845,6 @@
     "summary": "The US and China have agreed to extend their trade truce by half a year, US President Donald Trump said on Wednesday, days after he met with Chinese leader Xi Jinping in Miami.\n“The United States has just agreed on a six-month extension of our Busan Agreement on trade,” Trump said, adding that “people were worried about that”.\n“Both sides will avoid further escalation. That means tariffs,” Trump said.\n“This will allow us to continue our unprecedented progress, reshoring critical businesses back...",
     "published": "Wed, 23 Dec 2026 21:47:01 +0000",
     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/24b5da41-547e-4975-9566-b0b0464182d9_f29f8b5f.jpg?itok=YT8vDL2G&v=1798069068",
-    "source": "South China Morning Post",
-    "source_url": "https://www.scmp.com/",
-    "lang": "en"
-  },
-  {
-    "title": "The quiet economic win of electrifying Asia’s three-wheelers",
-    "link": "https://www.scmp.com/opinion/asia-opinion/article/3378869/quiet-economic-win-electrifying-asias-three-wheelers",
-    "summary": "If you’re Asian, you might have grown up around the humble autorickshaw. You might have taken one to school, squeezed in with far too many members of your family or haggled with a driver over the fare.\nKnown affectionately as tuk-tuks in many parts of Asia, these nimble, motorised three-wheelers that ferry passengers through narrow lanes and alleys, and just about everywhere else, are a godsend in neighbourhoods poorly served by public transport.\nMuch of the global conversation around electric...",
-    "published": "Wed, 23 Dec 2026 21:30:07 +0000",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/7ffd391c-6063-407b-b43d-7897bf54ed6f_0e52f713.jpg?itok=twa5VzLT&v=1797914885",
-    "source": "South China Morning Post",
-    "source_url": "https://www.scmp.com/",
-    "lang": "en"
-  },
-  {
-    "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
-    "link": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
-    "summary": "Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her political aide said.\nDespite facing a death sentence, Hasina has “expressed her determination and outlined plans” for a “homecoming” via the Benapole-Petrapole land crossing, the aide, Abu Obaidha Arin, said Wednesday.\n“This time, we are prepared, and we believe that at least 20 million people will come forward to welcome her home,” he said.\n“We...",
-    "published": "Wed, 23 Dec 2026 19:34:49 +0000",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/5297d141-7896-49f7-a75a-eec725b287ac_266a811e.jpg?itok=r_yDLeH4&v=1798054482",
     "source": "South China Morning Post",
     "source_url": "https://www.scmp.com/",
     "lang": "en"
