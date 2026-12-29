@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-29T01:39:36.170234+00:00",
+  "generated_at": "2026-12-29T05:31:58.004142+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "Tourist fined HK$3,000 for photographing pro-democracy singer Denise Ho in High Court",
-      "topic_url": "https://hongkongfp.com/2026/12/28/tourist-fined-hk3000-for-photographing-pro-democracy-singer-denise-ho-in-high-court/",
-      "generated_at": "2026-12-29T01:39:20.773421+00:00"
+      "topic_title": "Hong Kong sees rise in severe paediatric flu cases due to prolonged outbreak, expert says",
+      "topic_url": "https://hongkongfp.com/2026/12/29/hong-kong-sees-rise-in-severe-paediatric-flu-cases-due-to-prolonged-outbreak-expert-says/",
+      "generated_at": "2026-12-29T05:31:43.806236+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "Tourist fined HK$3,000 for photographing pro-democracy singer Denise Ho in High Court",
-      "topic_url": "https://hongkongfp.com/2026/12/28/tourist-fined-hk3000-for-photographing-pro-democracy-singer-denise-ho-in-high-court/",
-      "generated_at": "2026-12-29T01:39:21.065677+00:00"
+      "topic_title": "Hong Kong sees rise in severe paediatric flu cases due to prolonged outbreak, expert says",
+      "topic_url": "https://hongkongfp.com/2026/12/29/hong-kong-sees-rise-in-severe-paediatric-flu-cases-due-to-prolonged-outbreak-expert-says/",
+      "generated_at": "2026-12-29T05:31:43.971101+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "Tourist fined HK$3,000 for photographing pro-democracy singer Denise Ho in High Court",
-      "topic_summary": "A woman has been fined HK$3,000 for taking photographs of Hong Kong singer Denise Ho inside a courthouse last year, after she pleaded guilty and said she only wanted a picture of her idol in person.\n\n\n\nHigh Court. File photo: Kyle Lam/HKFP.\n\n\n\nLyuqiu Qingyue, 25, admitted on Monday at the Eastern Magistrates&#8217; Courts to one count of taking photographs in court, after she was prosecuted for taking photos inside the High Court last December.\n\n\n\nLyuqiu, who entered Hong Kong as a tourist from ",
-      "topic_url": "https://hongkongfp.com/2026/12/28/tourist-fined-hk3000-for-photographing-pro-democracy-singer-denise-ho-in-high-court/",
+      "topic_title": "Hong Kong sees rise in severe paediatric flu cases due to prolonged outbreak, expert says",
+      "topic_summary": "Hong Kong has seen an increase in severe flu cases among children this year, caused by a prolonged flu outbreak rather than stronger viruses, a respiratory medicine expert has said.\n\n\n\nDavid Hui. File photo: Supplied. \n\n\n\nThe city had recorded 33 severe paediatric flu cases as of last Friday, eight more than last year. Among them, five died, 24 have been discharged from hospital, one is in stable condition, and three are in serious condition.\n\n\n\nDavid Hui, a professor of respiratory medicine at ",
+      "topic_url": "https://hongkongfp.com/2026/12/29/hong-kong-sees-rise-in-severe-paediatric-flu-cases-due-to-prolonged-outbreak-expert-says/",
       "messages": [],
-      "generated_at": "2026-12-29T01:39:28.560114+00:00"
+      "generated_at": "2026-12-29T05:31:51.110262+00:00"
     },
     "zh": {
-      "topic_title": "Tourist fined HK$3,000 for photographing pro-democracy singer Denise Ho in High Court",
-      "topic_summary": "A woman has been fined HK$3,000 for taking photographs of Hong Kong singer Denise Ho inside a courthouse last year, after she pleaded guilty and said she only wanted a picture of her idol in person.\n\n\n\nHigh Court. File photo: Kyle Lam/HKFP.\n\n\n\nLyuqiu Qingyue, 25, admitted on Monday at the Eastern Magistrates&#8217; Courts to one count of taking photographs in court, after she was prosecuted for taking photos inside the High Court last December.\n\n\n\nLyuqiu, who entered Hong Kong as a tourist from ",
-      "topic_url": "https://hongkongfp.com/2026/12/28/tourist-fined-hk3000-for-photographing-pro-democracy-singer-denise-ho-in-high-court/",
+      "topic_title": "Hong Kong sees rise in severe paediatric flu cases due to prolonged outbreak, expert says",
+      "topic_summary": "Hong Kong has seen an increase in severe flu cases among children this year, caused by a prolonged flu outbreak rather than stronger viruses, a respiratory medicine expert has said.\n\n\n\nDavid Hui. File photo: Supplied. \n\n\n\nThe city had recorded 33 severe paediatric flu cases as of last Friday, eight more than last year. Among them, five died, 24 have been discharged from hospital, one is in stable condition, and three are in serious condition.\n\n\n\nDavid Hui, a professor of respiratory medicine at ",
+      "topic_url": "https://hongkongfp.com/2026/12/29/hong-kong-sees-rise-in-severe-paediatric-flu-cases-due-to-prolonged-outbreak-expert-says/",
       "messages": [],
-      "generated_at": "2026-12-29T01:39:36.170202+00:00"
+      "generated_at": "2026-12-29T05:31:58.004107+00:00"
     }
   }
 }
