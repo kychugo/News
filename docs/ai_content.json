@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-29T23:19:42.456325+00:00",
+  "generated_at": "2026-12-30T04:31:08.441802+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "Hong Kong man jailed for 10 weeks for posing as Tai Po fire victim to claim HK$10,000 subsidy",
-      "topic_url": "https://hongkongfp.com/2026/12/29/hong-kong-man-jailed-for-10-weeks-for-posing-as-tai-po-fire-victim-to-claim-hk10000-subsidy/",
-      "generated_at": "2026-12-29T23:19:28.405524+00:00"
+      "topic_title": "Queen Mary Hospital to begin moving clinical services to new block on Jan 11 after repairs to faulty lifts",
+      "topic_url": "https://hongkongfp.com/2026/12/30/queen-mary-hospital-to-begin-moving-clinical-services-to-new-block-on-jan-11-after-repairs-to-faulty-lifts/",
+      "generated_at": "2026-12-30T04:30:53.135343+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "Hong Kong man jailed for 10 weeks for posing as Tai Po fire victim to claim HK$10,000 subsidy",
-      "topic_url": "https://hongkongfp.com/2026/12/29/hong-kong-man-jailed-for-10-weeks-for-posing-as-tai-po-fire-victim-to-claim-hk10000-subsidy/",
-      "generated_at": "2026-12-29T23:19:28.560533+00:00"
+      "topic_title": "Queen Mary Hospital to begin moving clinical services to new block on Jan 11 after repairs to faulty lifts",
+      "topic_url": "https://hongkongfp.com/2026/12/30/queen-mary-hospital-to-begin-moving-clinical-services-to-new-block-on-jan-11-after-repairs-to-faulty-lifts/",
+      "generated_at": "2026-12-30T04:30:53.557781+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "Hong Kong man jailed for 10 weeks for posing as Tai Po fire victim to claim HK$10,000 subsidy",
-      "topic_summary": "A Hong Kong man has been jailed for 10 weeks for posing as a victim of the Tai Po fire in an attempt to receive HK$10,000 from a government subsidy scheme.\n\n\n\nWang Fuk Court seen in the distance on April 20, 2026. Photo: Kyle Lam/HKFP.\n\n\n\nWong Ho-kwan, who is unemployed, pleaded guilty to attempted fraud at the Fanling Magistrates&#8217; Courts on Tuesday.\n\n\n\nAccording to the case details, Wong told a care team &#8211; a government-backed neighbourhood support group &#8211; that he had lived in ",
-      "topic_url": "https://hongkongfp.com/2026/12/29/hong-kong-man-jailed-for-10-weeks-for-posing-as-tai-po-fire-victim-to-claim-hk10000-subsidy/",
+      "topic_title": "Queen Mary Hospital to begin moving clinical services to new block on Jan 11 after repairs to faulty lifts",
+      "topic_summary": "Hong Kong&#8217;s Queen Mary Hospital (QMH) has announced it will begin moving clinical services to its new block on January 11, after completing repairs to all 28 lifts following a scandal involving defective lift shafts.\n\n\n\nThe new clinical block of Hong Kong&#8217;s Queen Mary Hospital. Photo: GovHK.\n\n\n\nQMH said at a press conference on Tuesday that all the lifts in the new block had been operating well since they were repaired and handed over in mid-December, adding that it planned to move c",
+      "topic_url": "https://hongkongfp.com/2026/12/30/queen-mary-hospital-to-begin-moving-clinical-services-to-new-block-on-jan-11-after-repairs-to-faulty-lifts/",
       "messages": [],
-      "generated_at": "2026-12-29T23:19:35.521491+00:00"
+      "generated_at": "2026-12-30T04:31:00.981184+00:00"
     },
     "zh": {
-      "topic_title": "Hong Kong man jailed for 10 weeks for posing as Tai Po fire victim to claim HK$10,000 subsidy",
-      "topic_summary": "A Hong Kong man has been jailed for 10 weeks for posing as a victim of the Tai Po fire in an attempt to receive HK$10,000 from a government subsidy scheme.\n\n\n\nWang Fuk Court seen in the distance on April 20, 2026. Photo: Kyle Lam/HKFP.\n\n\n\nWong Ho-kwan, who is unemployed, pleaded guilty to attempted fraud at the Fanling Magistrates&#8217; Courts on Tuesday.\n\n\n\nAccording to the case details, Wong told a care team &#8211; a government-backed neighbourhood support group &#8211; that he had lived in ",
-      "topic_url": "https://hongkongfp.com/2026/12/29/hong-kong-man-jailed-for-10-weeks-for-posing-as-tai-po-fire-victim-to-claim-hk10000-subsidy/",
+      "topic_title": "Queen Mary Hospital to begin moving clinical services to new block on Jan 11 after repairs to faulty lifts",
+      "topic_summary": "Hong Kong&#8217;s Queen Mary Hospital (QMH) has announced it will begin moving clinical services to its new block on January 11, after completing repairs to all 28 lifts following a scandal involving defective lift shafts.\n\n\n\nThe new clinical block of Hong Kong&#8217;s Queen Mary Hospital. Photo: GovHK.\n\n\n\nQMH said at a press conference on Tuesday that all the lifts in the new block had been operating well since they were repaired and handed over in mid-December, adding that it planned to move c",
+      "topic_url": "https://hongkongfp.com/2026/12/30/queen-mary-hospital-to-begin-moving-clinical-services-to-new-block-on-jan-11-after-repairs-to-faulty-lifts/",
       "messages": [],
-      "generated_at": "2026-12-29T23:19:42.456297+00:00"
+      "generated_at": "2026-12-30T04:31:08.441762+00:00"
     }
   }
 }
