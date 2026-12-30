@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-30T19:04:25.413603+00:00",
+  "generated_at": "2026-12-30T23:27:19.908424+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
       "topic_title": "Kowloon Tong MTR exits reopen after bomb disposal officers clear suspicious luggage",
       "topic_url": "https://hongkongfp.com/2026/12/30/kowloon-tong-mtr-exits-reopen-after-bomb-disposal-officers-clear-suspicious-luggage/",
-      "generated_at": "2026-12-30T19:04:09.670839+00:00"
+      "generated_at": "2026-12-30T23:27:05.315528+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
       "topic_title": "Kowloon Tong MTR exits reopen after bomb disposal officers clear suspicious luggage",
       "topic_url": "https://hongkongfp.com/2026/12/30/kowloon-tong-mtr-exits-reopen-after-bomb-disposal-officers-clear-suspicious-luggage/",
-      "generated_at": "2026-12-30T19:04:10.091150+00:00"
+      "generated_at": "2026-12-30T23:27:05.545367+00:00"
     }
   },
   "arena": {
@@ -22,14 +22,14 @@
       "topic_summary": "Exits at Kowloon Tong MTR station have reopened after bomb disposal officers found no dangerous items in a piece of luggage flagged as suspicious.\n\n\n\nA bomb disposal officer with a device at Kowloon Tong MTR station on December 30, 2026. Screenshot: RTHK.\n\n\n\nExits A1, A2 and A3 were closed late Wednesday morning after police received a report of a suspicious piece of luggage in the station.\n\n\n\nOfficers arrived at the scene and told passengers to leave the station, while shops inside were ordered",
       "topic_url": "https://hongkongfp.com/2026/12/30/kowloon-tong-mtr-exits-reopen-after-bomb-disposal-officers-clear-suspicious-luggage/",
       "messages": [],
-      "generated_at": "2026-12-30T19:04:17.621785+00:00"
+      "generated_at": "2026-12-30T23:27:12.746417+00:00"
     },
     "zh": {
       "topic_title": "Kowloon Tong MTR exits reopen after bomb disposal officers clear suspicious luggage",
       "topic_summary": "Exits at Kowloon Tong MTR station have reopened after bomb disposal officers found no dangerous items in a piece of luggage flagged as suspicious.\n\n\n\nA bomb disposal officer with a device at Kowloon Tong MTR station on December 30, 2026. Screenshot: RTHK.\n\n\n\nExits A1, A2 and A3 were closed late Wednesday morning after police received a report of a suspicious piece of luggage in the station.\n\n\n\nOfficers arrived at the scene and told passengers to leave the station, while shops inside were ordered",
       "topic_url": "https://hongkongfp.com/2026/12/30/kowloon-tong-mtr-exits-reopen-after-bomb-disposal-officers-clear-suspicious-luggage/",
       "messages": [],
-      "generated_at": "2026-12-30T19:04:25.413569+00:00"
+      "generated_at": "2026-12-30T23:27:19.908392+00:00"
     }
   }
 }
