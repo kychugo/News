@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-30T04:31:08.441802+00:00",
+  "generated_at": "2026-12-30T13:38:35.906146+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
-      "topic_title": "Queen Mary Hospital to begin moving clinical services to new block on Jan 11 after repairs to faulty lifts",
-      "topic_url": "https://hongkongfp.com/2026/12/30/queen-mary-hospital-to-begin-moving-clinical-services-to-new-block-on-jan-11-after-repairs-to-faulty-lifts/",
-      "generated_at": "2026-12-30T04:30:53.135343+00:00"
+      "topic_title": "Matilda International Hospital hit by data breach affecting more than 1,100 people",
+      "topic_url": "https://hongkongfp.com/2026/12/30/matilda-international-hospital-hit-by-data-breach-affecting-more-than-1100-people/",
+      "generated_at": "2026-12-30T13:38:20.794219+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
-      "topic_title": "Queen Mary Hospital to begin moving clinical services to new block on Jan 11 after repairs to faulty lifts",
-      "topic_url": "https://hongkongfp.com/2026/12/30/queen-mary-hospital-to-begin-moving-clinical-services-to-new-block-on-jan-11-after-repairs-to-faulty-lifts/",
-      "generated_at": "2026-12-30T04:30:53.557781+00:00"
+      "topic_title": "Matilda International Hospital hit by data breach affecting more than 1,100 people",
+      "topic_url": "https://hongkongfp.com/2026/12/30/matilda-international-hospital-hit-by-data-breach-affecting-more-than-1100-people/",
+      "generated_at": "2026-12-30T13:38:21.008975+00:00"
     }
   },
   "arena": {
     "en": {
-      "topic_title": "Queen Mary Hospital to begin moving clinical services to new block on Jan 11 after repairs to faulty lifts",
-      "topic_summary": "Hong Kong&#8217;s Queen Mary Hospital (QMH) has announced it will begin moving clinical services to its new block on January 11, after completing repairs to all 28 lifts following a scandal involving defective lift shafts.\n\n\n\nThe new clinical block of Hong Kong&#8217;s Queen Mary Hospital. Photo: GovHK.\n\n\n\nQMH said at a press conference on Tuesday that all the lifts in the new block had been operating well since they were repaired and handed over in mid-December, adding that it planned to move c",
-      "topic_url": "https://hongkongfp.com/2026/12/30/queen-mary-hospital-to-begin-moving-clinical-services-to-new-block-on-jan-11-after-repairs-to-faulty-lifts/",
+      "topic_title": "Matilda International Hospital hit by data breach affecting more than 1,100 people",
+      "topic_summary": "A Hong Kong private hospital has been hit by a data breach affecting more than 1,100 people, including patients, sparking an investigation and marking the latest in a string of data security incidents in the city in recent weeks.\n\n\n\nThe Department of Health. File photo: GovHK.\n\n\n\nThe Department of Health said in a Tuesday statement that it was notified by Matilda International Hospital, a private hospital on The Peak, about unauthorised access to patients’ personal data on the hospital’s website",
+      "topic_url": "https://hongkongfp.com/2026/12/30/matilda-international-hospital-hit-by-data-breach-affecting-more-than-1100-people/",
       "messages": [],
-      "generated_at": "2026-12-30T04:31:00.981184+00:00"
+      "generated_at": "2026-12-30T13:38:28.535213+00:00"
     },
     "zh": {
-      "topic_title": "Queen Mary Hospital to begin moving clinical services to new block on Jan 11 after repairs to faulty lifts",
-      "topic_summary": "Hong Kong&#8217;s Queen Mary Hospital (QMH) has announced it will begin moving clinical services to its new block on January 11, after completing repairs to all 28 lifts following a scandal involving defective lift shafts.\n\n\n\nThe new clinical block of Hong Kong&#8217;s Queen Mary Hospital. Photo: GovHK.\n\n\n\nQMH said at a press conference on Tuesday that all the lifts in the new block had been operating well since they were repaired and handed over in mid-December, adding that it planned to move c",
-      "topic_url": "https://hongkongfp.com/2026/12/30/queen-mary-hospital-to-begin-moving-clinical-services-to-new-block-on-jan-11-after-repairs-to-faulty-lifts/",
+      "topic_title": "Matilda International Hospital hit by data breach affecting more than 1,100 people",
+      "topic_summary": "A Hong Kong private hospital has been hit by a data breach affecting more than 1,100 people, including patients, sparking an investigation and marking the latest in a string of data security incidents in the city in recent weeks.\n\n\n\nThe Department of Health. File photo: GovHK.\n\n\n\nThe Department of Health said in a Tuesday statement that it was notified by Matilda International Hospital, a private hospital on The Peak, about unauthorised access to patients’ personal data on the hospital’s website",
+      "topic_url": "https://hongkongfp.com/2026/12/30/matilda-international-hospital-hit-by-data-breach-affecting-more-than-1100-people/",
       "messages": [],
-      "generated_at": "2026-12-30T04:31:08.441762+00:00"
+      "generated_at": "2026-12-30T13:38:35.906111+00:00"
     }
   }
 }
