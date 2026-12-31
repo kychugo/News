@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-31T13:52:21.553687+00:00",
+  "generated_at": "2026-12-31T19:32:07.564764+00:00",
   "editorial": {
     "en": {
       "content": "",
       "model": "openai",
       "topic_title": "Trump signs bill banning Chinese car sales in US for 15 years",
       "topic_url": "https://hongkongfp.com/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/",
-      "generated_at": "2026-12-31T13:52:07.176817+00:00"
+      "generated_at": "2026-12-31T19:31:52.040299+00:00"
     },
     "zh": {
       "content": "",
       "model": "openai",
       "topic_title": "Trump signs bill banning Chinese car sales in US for 15 years",
       "topic_url": "https://hongkongfp.com/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/",
-      "generated_at": "2026-12-31T13:52:07.344363+00:00"
+      "generated_at": "2026-12-31T19:31:52.246301+00:00"
     }
   },
   "arena": {
@@ -22,14 +22,14 @@
       "topic_summary": "President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, US lawmakers said, drawing strong criticism from Beijing on Thursday.\n\n\n\nBYD electric cars awaiting export to South America stacked at the Taicang Port in Suzhou, in China’s eastern Jiangsu province on April 8, 2025. Photo: CN-STR/AFP.\n\n\n\nThe legislation is the latest move by Washington to restrict Chinese technology and products over national security concerns, followi",
       "topic_url": "https://hongkongfp.com/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/",
       "messages": [],
-      "generated_at": "2026-12-31T13:52:14.374772+00:00"
+      "generated_at": "2026-12-31T19:31:59.588831+00:00"
     },
     "zh": {
       "topic_title": "Trump signs bill banning Chinese car sales in US for 15 years",
       "topic_summary": "President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, US lawmakers said, drawing strong criticism from Beijing on Thursday.\n\n\n\nBYD electric cars awaiting export to South America stacked at the Taicang Port in Suzhou, in China’s eastern Jiangsu province on April 8, 2025. Photo: CN-STR/AFP.\n\n\n\nThe legislation is the latest move by Washington to restrict Chinese technology and products over national security concerns, followi",
       "topic_url": "https://hongkongfp.com/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/",
       "messages": [],
-      "generated_at": "2026-12-31T13:52:21.553648+00:00"
+      "generated_at": "2026-12-31T19:32:07.564728+00:00"
     }
   }
 }
